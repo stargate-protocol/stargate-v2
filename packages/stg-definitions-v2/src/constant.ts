@@ -212,6 +212,63 @@ export const DVNS = {
         [EndpointId.XDC_V2_MAINNET]: '0x307d81ef09c72730f57667bf1e9b62db4904053f',
         [EndpointId.ZKCONSENSYS_V2_MAINNET]: '0xda63525a0fc42bcc2cad1dd28708d5ed11849347',
     } satisfies Partial<Record<EndpointId, string>>,
+    CANARY_SPONSORED: {
+        [EndpointId.ABSTRACT_V2_MAINNET]: '0xd97e3c39b07913a3dddfba674270c2abbfe070a2',
+        [EndpointId.APE_V2_MAINNET]: '0x99efcb223bad7523411c8a7abd0ed250e23dad83',
+        [EndpointId.APEXFUSIONNEXUS_V2_MAINNET]: '0x3c4e4c3baa5d883654970fe34db8c943ebf43ab2',
+        [EndpointId.ARBITRUM_V2_MAINNET]: '0xbacfe8d53f8728b8980b9f99e897d8b29334c922',
+        [EndpointId.AULT_V2_MAINNET]: '0x3d68d48c315e91e69868cd2b7f730bae6913544c',
+        [EndpointId.AVALANCHE_V2_MAINNET]: '0xdec88bcef6ef7ecf1062d6554bbbc64dff8adb6e',
+        [EndpointId.BASE_V2_MAINNET]: '0xd752c8dbb10158d66c91518437349002d6542986',
+        [EndpointId.BERA_V2_MAINNET]: '0xc535feef6de466c62414774f9a1a70cd7f42ab5d',
+        [EndpointId.BSC_V2_MAINNET]: '0x97e19088d0c9d490a99b57fb52ad3636d7c3612c',
+        [EndpointId.COREDAO_V2_MAINNET]: '0x8bd6ca3229c03ffc4abb277d2a478073f6570999',
+        [EndpointId.CRONOSEVM_V2_MAINNET]: '0xb0646fb9028364ac1f04477271375ef32a8a5e62',
+        [EndpointId.DOMA_V2_MAINNET]: '0x6fdd7a49775d54dbdd9c797d06b9ca8bd867f6cd',
+        [EndpointId.ETHEREUM_V2_MAINNET]: '0xf9d2c0915cac4c75b7ae359089333c8ac258e12c',
+        [EndpointId.FLARE_V2_MAINNET]: '0x86858b2c7070d14c1cc7acc34253c528197e7d59',
+        [EndpointId.FLOW_V2_MAINNET]: '0x08b4aec7ef83a2e7e745a19c1250c352a855ce2d',
+        [EndpointId.FUSE_V2_MAINNET]: '0xa29e324aa1c75b37bd55d56c2d1417c581796529',
+        [EndpointId.GATELAYER_V2_MAINNET]: '0x7c4d515a56ad9149cc039769b185a6662bb55057',
+        [EndpointId.GENSYN_V2_MAINNET]: '0xf85f51c1d5b4de2446d99b104acfca7ff63bd3ad',
+        [EndpointId.HEDERA_V2_MAINNET]: '0x341b198d603cea5de488ccda612edf26c7a330ef',
+        [EndpointId.HEMI_V2_MAINNET]: '0x8f6fbca9d24f7177ee57a10b36d2ae3a74f4aefc',
+        [EndpointId.INJECTIVEEVM_V2_MAINNET]: '0x6bea5b5799f5fb11da9d801b2ae599e3237c92fd',
+        [EndpointId.INK_V2_MAINNET]: '0xb4f6632b78046de37531549dfb23d79862ca6a68',
+        [EndpointId.IOTA_V2_MAINNET]: '0x4d7933c0d6355b263b8396b18fe64e2609cb7e99',
+        [EndpointId.ISLANDER_V2_MAINNET]: '0xc033f93157a5a2a0ea1c4fddb673315737c87ea5',
+        [EndpointId.KAVA_V2_MAINNET]: '0x4702e2cfa0224ccc6a1073fc7838c7d2dfee66da',
+        [EndpointId.KLAYTN_V2_MAINNET]: '0x38f5e988234665d6307262ed6fa2057c7e7315e6',
+        [EndpointId.MANTA_V2_MAINNET]: '0xbe57e9e7d9eb16b92c6383792abe28d64a18c0f1',
+        [EndpointId.MANTLE_V2_MAINNET]: '0xcc2697009ac9c3bedfa5438cd92c033e4f310f82',
+        [EndpointId.MEMECORE_V2_MAINNET]: '0x5fddd320a1e29bb466fa635661b125d51d976f92',
+        [EndpointId.MOCA_V2_MAINNET]: '0xf0159a62617b98308793ac7395af673242a1cdac',
+        [EndpointId.NIBIRU_V2_MAINNET]: '0xbb78ee9aa83e3c4c6255413eb74a888b31aed52c',
+        [EndpointId.OG_V2_MAINNET]: '0xaef9e69b57041f3db7c3c1e91d3c2d65a1cae37d',
+        [EndpointId.OPN_V2_MAINNET]: '0xd841a741addcb6dea735d3b8c9faf96ba3f3d30d',
+        [EndpointId.OPTIMISM_V2_MAINNET]: '0x4be02c7e81bcd78ead40aac095a2115541f86c52',
+        [EndpointId.ORDERLY_V2_MAINNET]: '0xb212750bc22d26499dabf3ffe2ba1931dc3af3e1',
+        [EndpointId.PEAQ_V2_MAINNET]: '0x12dc44912b4715cfd73aadfb14ad8d2d2ed60f59',
+        [EndpointId.PLASMA_V2_MAINNET]: '0x2cad582a78e71c5756e7e4851c365d86d95645b4',
+        [EndpointId.PLUMEPHOENIX_V2_MAINNET]: '0xb941ec9e7fb7e0e991e59f1206f7965afcab1f99',
+        [EndpointId.POLYGON_V2_MAINNET]: '0xe34a8d1c1e8ec397314ac019879df14de9bcf490',
+        [EndpointId.RAYLS_V2_MAINNET]: '0x051820c894fd8864247b001d3ec48a40ecefe896',
+        [EndpointId.REDBELLY_V2_MAINNET]: '0xe3109707aaac00f16a5a736b418a9e5104e23f21',
+        [EndpointId.ROOTSTOCK_V2_MAINNET]: '0xa276bff946dc76e415d49fa16bba3e2d8e70e15b',
+        [EndpointId.SCROLL_V2_MAINNET]: '0xe81d43f3a41c9a4901cda66165aba3a397827b69',
+        [EndpointId.SEI_V2_MAINNET]: '0xff7a69c1a5a887e15183f064cab571d111fb3dec',
+        [EndpointId.SOMNIA_V2_MAINNET]: '0x74c95cf31d4acc69a3b5193535aea15930a973ab',
+        [EndpointId.SONEIUM_V2_MAINNET]: '0x4c745c8fba0633f7f4c0c481cbe1fd5f8c2f9047',
+        [EndpointId.SONIC_V2_MAINNET]: '0xe98e6dbf8fb7aa6c8c377ebf769e84ce5cdf7772',
+        [EndpointId.STABLE_V2_MAINNET]: '0x003853cf57b7c769e6ce798dee268574e3e4a2a3',
+        [EndpointId.STORY_V2_MAINNET]: '0x83ca83a27607984613f56aef3880d27f0100f338',
+        [EndpointId.SUBTENSOREVM_V2_MAINNET]: '0xccdebdb5acfd6ae062859ac66653b10ed77586c2',
+        [EndpointId.TELOS_V2_MAINNET]: '0x1af9cbccb874f900bef791d2c3dabbfed4046b2f',
+        [EndpointId.TEMPO_V2_MAINNET]: '0xe23dc7996e569cdae276021dbd654289ff85242e',
+        [EndpointId.UNICHAIN_V2_MAINNET]: '0x06bd01bfa19ac2c1974cb7a36dde44ce1068a8c5',
+        [EndpointId.XDC_V2_MAINNET]: '0xa4ab35c4f165cd80de2445419bcb303e3b46f13b',
+        [EndpointId.ZKCONSENSYS_V2_MAINNET]: '0x1c2ebcb8018af15447b1df30cbf60bf4b798b37d',
+    } satisfies Partial<Record<EndpointId, string>>,
 }
 
 export const EXECUTORS = {
@@ -1316,8 +1373,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.ABSTRACT_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.ABSTRACT_V2_MAINNET],
-                DVNS.CANARY[EndpointId.ABSTRACT_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.ABSTRACT_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.ABSTRACT_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
 
             executor: EXECUTORS.LZ_LABS[EndpointId.ABSTRACT_V2_MAINNET],
         },
@@ -1326,8 +1387,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.ABSTRACT_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.ABSTRACT_V2_MAINNET],
-                DVNS.CANARY[EndpointId.ABSTRACT_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.ABSTRACT_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.ABSTRACT_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.ABSTRACT_V2_MAINNET],
         },
         oneSigConfig: {
@@ -1354,20 +1419,16 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.APE_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.APE_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.APE_V2_MAINNET],
-                DVNS.CANARY[EndpointId.APE_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.APE_V2_MAINNET], DVNS.LZ_LABS[EndpointId.APE_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.APE_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.APE_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.APE_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.APE_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.APE_V2_MAINNET],
-                DVNS.CANARY[EndpointId.APE_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.APE_V2_MAINNET], DVNS.LZ_LABS[EndpointId.APE_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.APE_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.APE_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.APE_V2_MAINNET],
         },
         oneSigConfig: {
@@ -1397,8 +1458,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.APEXFUSIONNEXUS_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.APEXFUSIONNEXUS_V2_MAINNET],
-                DVNS.CANARY[EndpointId.APEXFUSIONNEXUS_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.APEXFUSIONNEXUS_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.APEXFUSIONNEXUS_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.APEXFUSIONNEXUS_V2_MAINNET],
         },
         tokenMessaging: {
@@ -1406,8 +1471,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.APEXFUSIONNEXUS_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.APEXFUSIONNEXUS_V2_MAINNET],
-                DVNS.CANARY[EndpointId.APEXFUSIONNEXUS_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.APEXFUSIONNEXUS_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.APEXFUSIONNEXUS_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.APEXFUSIONNEXUS_V2_MAINNET],
         },
         oneSigConfig: {
@@ -1421,8 +1490,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.ARBITRUM_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.ARBITRUM_V2_MAINNET],
-                DVNS.CANARY[EndpointId.ARBITRUM_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.ARBITRUM_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.ARBITRUM_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             perPathRequiredDVNs: {
                 [EndpointId.BERA_V2_MAINNET]: [DVNS.LZ_LABS[EndpointId.ARBITRUM_V2_MAINNET]],
             },
@@ -1431,7 +1504,7 @@ export const NETWORKS: NetworksConfig = {
                     DVNS.NETHERMIND[EndpointId.ARBITRUM_V2_MAINNET],
                     DVNS.BERA[EndpointId.ARBITRUM_V2_MAINNET],
                     DVNS.USDT0[EndpointId.ARBITRUM_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.ARBITRUM_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.ARBITRUM_V2_MAINNET],
                 ],
             },
             perPathOptionalDVNsThreshold: {
@@ -1444,8 +1517,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.ARBITRUM_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.ARBITRUM_V2_MAINNET],
-                DVNS.CANARY[EndpointId.ARBITRUM_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.ARBITRUM_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.ARBITRUM_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             perPathRequiredDVNs: {
                 [EndpointId.BERA_V2_MAINNET]: [DVNS.LZ_LABS[EndpointId.ARBITRUM_V2_MAINNET]],
             },
@@ -1454,7 +1531,7 @@ export const NETWORKS: NetworksConfig = {
                     DVNS.NETHERMIND[EndpointId.ARBITRUM_V2_MAINNET],
                     DVNS.BERA[EndpointId.ARBITRUM_V2_MAINNET],
                     DVNS.USDT0[EndpointId.ARBITRUM_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.ARBITRUM_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.ARBITRUM_V2_MAINNET],
                 ],
             },
             perPathOptionalDVNsThreshold: {
@@ -1484,20 +1561,16 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.AULT_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.AULT_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.AULT_V2_MAINNET],
-                DVNS.CANARY[EndpointId.AULT_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.AULT_V2_MAINNET], DVNS.LZ_LABS[EndpointId.AULT_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.AULT_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.AULT_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.AULT_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.AULT_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.AULT_V2_MAINNET],
-                DVNS.CANARY[EndpointId.AULT_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.AULT_V2_MAINNET], DVNS.LZ_LABS[EndpointId.AULT_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.AULT_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.AULT_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.AULT_V2_MAINNET],
         },
         oneSigConfig: {
@@ -1511,14 +1584,17 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.AVALANCHE_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.AVALANCHE_V2_MAINNET],
-                DVNS.CANARY[EndpointId.AVALANCHE_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.AVALANCHE_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.AVALANCHE_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             perPathRequiredDVNs: {
                 [EndpointId.BERA_V2_MAINNET]: [DVNS.LZ_LABS[EndpointId.AVALANCHE_V2_MAINNET]],
                 [EndpointId.BSC_V2_MAINNET]: [
                     DVNS.NETHERMIND[EndpointId.AVALANCHE_V2_MAINNET],
                     DVNS.LZ_LABS[EndpointId.AVALANCHE_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.AVALANCHE_V2_MAINNET],
                 ],
             },
             perPathOptionalDVNs: {
@@ -1526,7 +1602,7 @@ export const NETWORKS: NetworksConfig = {
                     DVNS.NETHERMIND[EndpointId.AVALANCHE_V2_MAINNET],
                     DVNS.BERA[EndpointId.AVALANCHE_V2_MAINNET],
                     DVNS.USDT0[EndpointId.AVALANCHE_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.AVALANCHE_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.AVALANCHE_V2_MAINNET],
                 ],
             },
             perPathOptionalDVNsThreshold: {
@@ -1539,14 +1615,17 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.AVALANCHE_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.AVALANCHE_V2_MAINNET],
-                DVNS.CANARY[EndpointId.AVALANCHE_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.AVALANCHE_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.AVALANCHE_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             perPathRequiredDVNs: {
                 [EndpointId.BERA_V2_MAINNET]: [DVNS.LZ_LABS[EndpointId.AVALANCHE_V2_MAINNET]],
                 [EndpointId.BSC_V2_MAINNET]: [
                     DVNS.NETHERMIND[EndpointId.AVALANCHE_V2_MAINNET],
                     DVNS.LZ_LABS[EndpointId.AVALANCHE_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.AVALANCHE_V2_MAINNET],
                 ],
             },
             perPathOptionalDVNs: {
@@ -1554,7 +1633,7 @@ export const NETWORKS: NetworksConfig = {
                     DVNS.NETHERMIND[EndpointId.AVALANCHE_V2_MAINNET],
                     DVNS.BERA[EndpointId.AVALANCHE_V2_MAINNET],
                     DVNS.USDT0[EndpointId.AVALANCHE_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.AVALANCHE_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.AVALANCHE_V2_MAINNET],
                 ],
             },
             perPathOptionalDVNsThreshold: {
@@ -1574,20 +1653,16 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.BASE_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.BASE_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.BASE_V2_MAINNET],
-                DVNS.CANARY[EndpointId.BASE_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.BASE_V2_MAINNET], DVNS.LZ_LABS[EndpointId.BASE_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.BASE_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.BASE_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.BASE_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.BASE_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.BASE_V2_MAINNET],
-                DVNS.CANARY[EndpointId.BASE_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.BASE_V2_MAINNET], DVNS.LZ_LABS[EndpointId.BASE_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.BASE_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.BASE_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.BASE_V2_MAINNET],
         },
         oneSigConfig: {
@@ -1602,11 +1677,9 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.BERA_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.BERA_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.BERA_V2_MAINNET],
-                DVNS.CANARY[EndpointId.BERA_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.BERA_V2_MAINNET], DVNS.LZ_LABS[EndpointId.BERA_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.BERA_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.BERA_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             perPathRequiredDVNs: {
                 [EndpointId.ARBITRUM_V2_MAINNET]: [DVNS.LZ_LABS[EndpointId.BERA_V2_MAINNET]],
                 [EndpointId.AVALANCHE_V2_MAINNET]: [DVNS.LZ_LABS[EndpointId.BERA_V2_MAINNET]],
@@ -1620,37 +1693,37 @@ export const NETWORKS: NetworksConfig = {
                     DVNS.NETHERMIND[EndpointId.BERA_V2_MAINNET],
                     DVNS.BERA[EndpointId.BERA_V2_MAINNET],
                     DVNS.USDT0[EndpointId.BERA_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.BERA_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.BERA_V2_MAINNET],
                 ],
                 [EndpointId.AVALANCHE_V2_MAINNET]: [
                     DVNS.NETHERMIND[EndpointId.BERA_V2_MAINNET],
                     DVNS.BERA[EndpointId.BERA_V2_MAINNET],
                     DVNS.USDT0[EndpointId.BERA_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.BERA_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.BERA_V2_MAINNET],
                 ],
                 [EndpointId.BSC_V2_MAINNET]: [
                     DVNS.NETHERMIND[EndpointId.BERA_V2_MAINNET],
                     DVNS.BERA[EndpointId.BERA_V2_MAINNET],
                     DVNS.USDT0[EndpointId.BERA_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.BERA_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.BERA_V2_MAINNET],
                 ],
                 [EndpointId.ETHEREUM_V2_MAINNET]: [
                     DVNS.NETHERMIND[EndpointId.BERA_V2_MAINNET],
                     DVNS.BERA[EndpointId.BERA_V2_MAINNET],
                     DVNS.USDT0[EndpointId.BERA_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.BERA_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.BERA_V2_MAINNET],
                 ],
                 [EndpointId.OPTIMISM_V2_MAINNET]: [
                     DVNS.NETHERMIND[EndpointId.BERA_V2_MAINNET],
                     DVNS.BERA[EndpointId.BERA_V2_MAINNET],
                     DVNS.USDT0[EndpointId.BERA_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.BERA_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.BERA_V2_MAINNET],
                 ],
                 [EndpointId.POLYGON_V2_MAINNET]: [
                     DVNS.NETHERMIND[EndpointId.BERA_V2_MAINNET],
                     DVNS.BERA[EndpointId.BERA_V2_MAINNET],
                     DVNS.USDT0[EndpointId.BERA_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.BERA_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.BERA_V2_MAINNET],
                 ],
             },
             perPathOptionalDVNsThreshold: {
@@ -1665,11 +1738,9 @@ export const NETWORKS: NetworksConfig = {
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.BERA_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.BERA_V2_MAINNET],
-                DVNS.CANARY[EndpointId.BERA_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.BERA_V2_MAINNET], DVNS.LZ_LABS[EndpointId.BERA_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.BERA_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.BERA_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             perPathRequiredDVNs: {
                 [EndpointId.ARBITRUM_V2_MAINNET]: [DVNS.LZ_LABS[EndpointId.BERA_V2_MAINNET]],
                 [EndpointId.AVALANCHE_V2_MAINNET]: [DVNS.LZ_LABS[EndpointId.BERA_V2_MAINNET]],
@@ -1683,37 +1754,37 @@ export const NETWORKS: NetworksConfig = {
                     DVNS.NETHERMIND[EndpointId.BERA_V2_MAINNET],
                     DVNS.BERA[EndpointId.BERA_V2_MAINNET],
                     DVNS.USDT0[EndpointId.BERA_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.BERA_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.BERA_V2_MAINNET],
                 ],
                 [EndpointId.AVALANCHE_V2_MAINNET]: [
                     DVNS.NETHERMIND[EndpointId.BERA_V2_MAINNET],
                     DVNS.BERA[EndpointId.BERA_V2_MAINNET],
                     DVNS.USDT0[EndpointId.BERA_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.BERA_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.BERA_V2_MAINNET],
                 ],
                 [EndpointId.BSC_V2_MAINNET]: [
                     DVNS.NETHERMIND[EndpointId.BERA_V2_MAINNET],
                     DVNS.BERA[EndpointId.BERA_V2_MAINNET],
                     DVNS.USDT0[EndpointId.BERA_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.BERA_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.BERA_V2_MAINNET],
                 ],
                 [EndpointId.ETHEREUM_V2_MAINNET]: [
                     DVNS.NETHERMIND[EndpointId.BERA_V2_MAINNET],
                     DVNS.BERA[EndpointId.BERA_V2_MAINNET],
                     DVNS.USDT0[EndpointId.BERA_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.BERA_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.BERA_V2_MAINNET],
                 ],
                 [EndpointId.OPTIMISM_V2_MAINNET]: [
                     DVNS.NETHERMIND[EndpointId.BERA_V2_MAINNET],
                     DVNS.BERA[EndpointId.BERA_V2_MAINNET],
                     DVNS.USDT0[EndpointId.BERA_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.BERA_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.BERA_V2_MAINNET],
                 ],
                 [EndpointId.POLYGON_V2_MAINNET]: [
                     DVNS.NETHERMIND[EndpointId.BERA_V2_MAINNET],
                     DVNS.BERA[EndpointId.BERA_V2_MAINNET],
                     DVNS.USDT0[EndpointId.BERA_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.BERA_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.BERA_V2_MAINNET],
                 ],
             },
             perPathOptionalDVNsThreshold: {
@@ -1760,16 +1831,13 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.BSC_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.BSC_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.BSC_V2_MAINNET],
-                DVNS.CANARY[EndpointId.BSC_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.BSC_V2_MAINNET], DVNS.LZ_LABS[EndpointId.BSC_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.BSC_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.BSC_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             perPathRequiredDVNs: {
                 [EndpointId.AVALANCHE_V2_MAINNET]: [
                     DVNS.NETHERMIND[EndpointId.BSC_V2_MAINNET],
                     DVNS.LZ_LABS[EndpointId.BSC_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.BSC_V2_MAINNET],
                 ],
                 [EndpointId.BERA_V2_MAINNET]: [DVNS.LZ_LABS[EndpointId.BSC_V2_MAINNET]],
             },
@@ -1778,7 +1846,7 @@ export const NETWORKS: NetworksConfig = {
                     DVNS.NETHERMIND[EndpointId.BSC_V2_MAINNET],
                     DVNS.BERA[EndpointId.BSC_V2_MAINNET],
                     DVNS.USDT0[EndpointId.BSC_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.BSC_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.BSC_V2_MAINNET],
                 ],
             },
             perPathOptionalDVNsThreshold: {
@@ -1788,16 +1856,13 @@ export const NETWORKS: NetworksConfig = {
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.BSC_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.BSC_V2_MAINNET],
-                DVNS.CANARY[EndpointId.BSC_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.BSC_V2_MAINNET], DVNS.LZ_LABS[EndpointId.BSC_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.BSC_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.BSC_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             perPathRequiredDVNs: {
                 [EndpointId.AVALANCHE_V2_MAINNET]: [
                     DVNS.NETHERMIND[EndpointId.BSC_V2_MAINNET],
                     DVNS.LZ_LABS[EndpointId.BSC_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.BSC_V2_MAINNET],
                 ],
                 [EndpointId.BERA_V2_MAINNET]: [DVNS.LZ_LABS[EndpointId.BSC_V2_MAINNET]],
             },
@@ -1806,7 +1871,7 @@ export const NETWORKS: NetworksConfig = {
                     DVNS.NETHERMIND[EndpointId.BSC_V2_MAINNET],
                     DVNS.BERA[EndpointId.BSC_V2_MAINNET],
                     DVNS.USDT0[EndpointId.BSC_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.BSC_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.BSC_V2_MAINNET],
                 ],
             },
             perPathOptionalDVNsThreshold: {
@@ -1827,20 +1892,22 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.COREDAO_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.COREDAO_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.COREDAO_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.COREDAO_V2_MAINNET], DVNS.LZ_LABS[EndpointId.COREDAO_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.COREDAO_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.COREDAO_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.COREDAO_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.COREDAO_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.COREDAO_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.COREDAO_V2_MAINNET], DVNS.LZ_LABS[EndpointId.COREDAO_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.COREDAO_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.COREDAO_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.COREDAO_V2_MAINNET],
         },
         oneSigConfig: {
@@ -1858,8 +1925,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.CRONOSEVM_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.CRONOSEVM_V2_MAINNET],
-                DVNS.CANARY[EndpointId.CRONOSEVM_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.CRONOSEVM_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.CRONOSEVM_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.CRONOSEVM_V2_MAINNET],
         },
         tokenMessaging: {
@@ -1867,8 +1938,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.CRONOSEVM_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.CRONOSEVM_V2_MAINNET],
-                DVNS.CANARY[EndpointId.CRONOSEVM_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.CRONOSEVM_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.CRONOSEVM_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.CRONOSEVM_V2_MAINNET],
         },
         oneSigConfig: {
@@ -1895,20 +1970,16 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.DOMA_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.DOMA_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.DOMA_V2_MAINNET],
-                DVNS.CANARY[EndpointId.DOMA_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.DOMA_V2_MAINNET], DVNS.LZ_LABS[EndpointId.DOMA_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.DOMA_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.DOMA_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.DOMA_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.DOMA_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.DOMA_V2_MAINNET],
-                DVNS.CANARY[EndpointId.DOMA_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.DOMA_V2_MAINNET], DVNS.LZ_LABS[EndpointId.DOMA_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.DOMA_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.DOMA_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.DOMA_V2_MAINNET],
         },
         oneSigConfig: {
@@ -1922,8 +1993,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.ETHEREUM_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.ETHEREUM_V2_MAINNET],
-                DVNS.CANARY[EndpointId.ETHEREUM_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.ETHEREUM_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.ETHEREUM_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             perPathRequiredDVNs: {
                 [EndpointId.BERA_V2_MAINNET]: [DVNS.LZ_LABS[EndpointId.ETHEREUM_V2_MAINNET]],
             },
@@ -1932,7 +2007,7 @@ export const NETWORKS: NetworksConfig = {
                     DVNS.NETHERMIND[EndpointId.ETHEREUM_V2_MAINNET],
                     DVNS.BERA[EndpointId.ETHEREUM_V2_MAINNET],
                     DVNS.USDT0[EndpointId.ETHEREUM_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.ETHEREUM_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.ETHEREUM_V2_MAINNET],
                 ],
             },
             perPathOptionalDVNsThreshold: {
@@ -1945,8 +2020,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.ETHEREUM_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.ETHEREUM_V2_MAINNET],
-                DVNS.CANARY[EndpointId.ETHEREUM_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.ETHEREUM_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.ETHEREUM_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             perPathRequiredDVNs: {
                 [EndpointId.BERA_V2_MAINNET]: [DVNS.LZ_LABS[EndpointId.ETHEREUM_V2_MAINNET]],
             },
@@ -1955,7 +2034,7 @@ export const NETWORKS: NetworksConfig = {
                     DVNS.NETHERMIND[EndpointId.ETHEREUM_V2_MAINNET],
                     DVNS.BERA[EndpointId.ETHEREUM_V2_MAINNET],
                     DVNS.USDT0[EndpointId.ETHEREUM_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.ETHEREUM_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.ETHEREUM_V2_MAINNET],
                 ],
             },
             perPathOptionalDVNsThreshold: {
@@ -2007,20 +2086,22 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.FLARE_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.FLARE_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.FLARE_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.FLARE_V2_MAINNET], DVNS.LZ_LABS[EndpointId.FLARE_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.FLARE_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.FLARE_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.FLARE_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.FLARE_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.FLARE_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.FLARE_V2_MAINNET], DVNS.LZ_LABS[EndpointId.FLARE_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.FLARE_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.FLARE_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.FLARE_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2047,20 +2128,16 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.FLOW_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.FLOW_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.FLOW_V2_MAINNET],
-                DVNS.CANARY[EndpointId.FLOW_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.FLOW_V2_MAINNET], DVNS.LZ_LABS[EndpointId.FLOW_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.FLOW_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.FLOW_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.FLOW_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.FLOW_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.FLOW_V2_MAINNET],
-                DVNS.CANARY[EndpointId.FLOW_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.FLOW_V2_MAINNET], DVNS.LZ_LABS[EndpointId.FLOW_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.FLOW_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.FLOW_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.FLOW_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2097,20 +2174,16 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.FUSE_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.FUSE_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.FUSE_V2_MAINNET],
-                DVNS.CANARY[EndpointId.FUSE_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.FUSE_V2_MAINNET], DVNS.LZ_LABS[EndpointId.FUSE_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.FUSE_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.FUSE_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.FUSE_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.FUSE_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.FUSE_V2_MAINNET],
-                DVNS.CANARY[EndpointId.FUSE_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.FUSE_V2_MAINNET], DVNS.LZ_LABS[EndpointId.FUSE_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.FUSE_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.FUSE_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.FUSE_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2140,8 +2213,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.GATELAYER_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.GATELAYER_V2_MAINNET],
-                DVNS.CANARY[EndpointId.GATELAYER_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.GATELAYER_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.GATELAYER_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.GATELAYER_V2_MAINNET],
         },
         tokenMessaging: {
@@ -2149,8 +2226,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.GATELAYER_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.GATELAYER_V2_MAINNET],
-                DVNS.CANARY[EndpointId.GATELAYER_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.GATELAYER_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.GATELAYER_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.GATELAYER_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2161,20 +2242,22 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.GENSYN_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.GENSYN_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.GENSYN_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.GENSYN_V2_MAINNET], DVNS.LZ_LABS[EndpointId.GENSYN_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.GENSYN_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.GENSYN_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.GENSYN_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.GENSYN_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.GENSYN_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.GENSYN_V2_MAINNET], DVNS.LZ_LABS[EndpointId.GENSYN_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.GENSYN_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.GENSYN_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.GENSYN_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2185,20 +2268,22 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.HEDERA_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.HEDERA_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.HEDERA_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.HEDERA_V2_MAINNET], DVNS.LZ_LABS[EndpointId.HEDERA_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.HEDERA_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.HEDERA_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.HEDERA_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.HEDERA_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.HEDERA_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.HEDERA_V2_MAINNET], DVNS.LZ_LABS[EndpointId.HEDERA_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.HEDERA_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.HEDERA_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.HEDERA_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2225,20 +2310,16 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.HEMI_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.HEMI_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.HEMI_V2_MAINNET],
-                DVNS.CANARY[EndpointId.HEMI_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.HEMI_V2_MAINNET], DVNS.LZ_LABS[EndpointId.HEMI_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.HEMI_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.HEMI_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.HEMI_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.HEMI_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.HEMI_V2_MAINNET],
-                DVNS.CANARY[EndpointId.HEMI_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.HEMI_V2_MAINNET], DVNS.LZ_LABS[EndpointId.HEMI_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.HEMI_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.HEMI_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.HEMI_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2268,8 +2349,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.INJECTIVEEVM_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.INJECTIVEEVM_V2_MAINNET],
-                DVNS.CANARY[EndpointId.INJECTIVEEVM_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.INJECTIVEEVM_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.INJECTIVEEVM_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.INJECTIVEEVM_V2_MAINNET],
             sendCreditGasLimit: 2n * DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG.sendCreditGasLimit,
         },
@@ -2278,8 +2363,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.INJECTIVEEVM_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.INJECTIVEEVM_V2_MAINNET],
-                DVNS.CANARY[EndpointId.INJECTIVEEVM_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.INJECTIVEEVM_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.INJECTIVEEVM_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.INJECTIVEEVM_V2_MAINNET],
             taxiGasLimit: 3n * DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG.taxiGasLimit,
         },
@@ -2291,20 +2380,16 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.INK_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.INK_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.INK_V2_MAINNET],
-                DVNS.CANARY[EndpointId.INK_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.INK_V2_MAINNET], DVNS.LZ_LABS[EndpointId.INK_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.INK_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.INK_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.INK_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.INK_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.INK_V2_MAINNET],
-                DVNS.CANARY[EndpointId.INK_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.INK_V2_MAINNET], DVNS.LZ_LABS[EndpointId.INK_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.INK_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.INK_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.INK_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2331,20 +2416,16 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.IOTA_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.IOTA_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.IOTA_V2_MAINNET],
-                DVNS.CANARY[EndpointId.IOTA_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.IOTA_V2_MAINNET], DVNS.LZ_LABS[EndpointId.IOTA_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.IOTA_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.IOTA_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.IOTA_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.IOTA_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.IOTA_V2_MAINNET],
-                DVNS.CANARY[EndpointId.IOTA_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.IOTA_V2_MAINNET], DVNS.LZ_LABS[EndpointId.IOTA_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.IOTA_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.IOTA_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.IOTA_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2374,8 +2455,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.ISLANDER_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.ISLANDER_V2_MAINNET],
-                DVNS.CANARY[EndpointId.ISLANDER_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.ISLANDER_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.ISLANDER_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.ISLANDER_V2_MAINNET],
         },
         tokenMessaging: {
@@ -2383,8 +2468,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.ISLANDER_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.ISLANDER_V2_MAINNET],
-                DVNS.CANARY[EndpointId.ISLANDER_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.ISLANDER_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.ISLANDER_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.ISLANDER_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2411,20 +2500,16 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.KAVA_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.KAVA_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.KAVA_V2_MAINNET],
-                DVNS.CANARY[EndpointId.KAVA_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.KAVA_V2_MAINNET], DVNS.LZ_LABS[EndpointId.KAVA_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.KAVA_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.KAVA_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.KAVA_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.KAVA_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.KAVA_V2_MAINNET],
-                DVNS.CANARY[EndpointId.KAVA_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.KAVA_V2_MAINNET], DVNS.LZ_LABS[EndpointId.KAVA_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.KAVA_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.KAVA_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.KAVA_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2439,20 +2524,22 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.KLAYTN_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.KLAYTN_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.KLAYTN_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.KLAYTN_V2_MAINNET], DVNS.LZ_LABS[EndpointId.KLAYTN_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.KLAYTN_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.KLAYTN_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.KLAYTN_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.KLAYTN_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.KLAYTN_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.KLAYTN_V2_MAINNET], DVNS.LZ_LABS[EndpointId.KLAYTN_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.KLAYTN_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.KLAYTN_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.KLAYTN_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2467,20 +2554,22 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.MANTA_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.MANTA_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.MANTA_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.MANTA_V2_MAINNET], DVNS.LZ_LABS[EndpointId.MANTA_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.MANTA_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.MANTA_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.MANTA_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.MANTA_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.MANTA_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.MANTA_V2_MAINNET], DVNS.LZ_LABS[EndpointId.MANTA_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.MANTA_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.MANTA_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.MANTA_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2507,20 +2596,22 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.MANTLE_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.MANTLE_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.MANTLE_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.MANTLE_V2_MAINNET], DVNS.LZ_LABS[EndpointId.MANTLE_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.MANTLE_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.MANTLE_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.MANTLE_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.MANTLE_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.MANTLE_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.MANTLE_V2_MAINNET], DVNS.LZ_LABS[EndpointId.MANTLE_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.MANTLE_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.MANTLE_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.MANTLE_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2538,8 +2629,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.MEMECORE_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.MEMECORE_V2_MAINNET],
-                DVNS.CANARY[EndpointId.MEMECORE_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.MEMECORE_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.MEMECORE_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.MEMECORE_V2_MAINNET],
         },
         tokenMessaging: {
@@ -2547,8 +2642,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.MEMECORE_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.MEMECORE_V2_MAINNET],
-                DVNS.CANARY[EndpointId.MEMECORE_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.MEMECORE_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.MEMECORE_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.MEMECORE_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2559,20 +2658,16 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.MOCA_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.MOCA_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.MOCA_V2_MAINNET],
-                DVNS.CANARY[EndpointId.MOCA_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.MOCA_V2_MAINNET], DVNS.LZ_LABS[EndpointId.MOCA_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.MOCA_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.MOCA_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.MOCA_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.MOCA_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.MOCA_V2_MAINNET],
-                DVNS.CANARY[EndpointId.MOCA_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.MOCA_V2_MAINNET], DVNS.LZ_LABS[EndpointId.MOCA_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.MOCA_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.MOCA_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.MOCA_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2593,20 +2688,22 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.NIBIRU_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.NIBIRU_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.NIBIRU_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.NIBIRU_V2_MAINNET], DVNS.LZ_LABS[EndpointId.NIBIRU_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.NIBIRU_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.NIBIRU_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.NIBIRU_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.NIBIRU_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.NIBIRU_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.NIBIRU_V2_MAINNET], DVNS.LZ_LABS[EndpointId.NIBIRU_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.NIBIRU_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.NIBIRU_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.NIBIRU_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2633,20 +2730,16 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.OG_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.OG_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.OG_V2_MAINNET],
-                DVNS.CANARY[EndpointId.OG_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.OG_V2_MAINNET], DVNS.LZ_LABS[EndpointId.OG_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.OG_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.OG_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.OG_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.OG_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.OG_V2_MAINNET],
-                DVNS.CANARY[EndpointId.OG_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.OG_V2_MAINNET], DVNS.LZ_LABS[EndpointId.OG_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.OG_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.OG_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.OG_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2667,20 +2760,16 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.OPN_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.OPN_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.OPN_V2_MAINNET],
-                DVNS.CANARY[EndpointId.OPN_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.OPN_V2_MAINNET], DVNS.LZ_LABS[EndpointId.OPN_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.OPN_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.OPN_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.OPN_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.OPN_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.OPN_V2_MAINNET],
-                DVNS.CANARY[EndpointId.OPN_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.OPN_V2_MAINNET], DVNS.LZ_LABS[EndpointId.OPN_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.OPN_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.OPN_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.OPN_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2694,8 +2783,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.OPTIMISM_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.OPTIMISM_V2_MAINNET],
-                DVNS.CANARY[EndpointId.OPTIMISM_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.OPTIMISM_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.OPTIMISM_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             perPathRequiredDVNs: {
                 [EndpointId.BERA_V2_MAINNET]: [DVNS.LZ_LABS[EndpointId.OPTIMISM_V2_MAINNET]],
             },
@@ -2704,7 +2797,7 @@ export const NETWORKS: NetworksConfig = {
                     DVNS.NETHERMIND[EndpointId.OPTIMISM_V2_MAINNET],
                     DVNS.BERA[EndpointId.OPTIMISM_V2_MAINNET],
                     DVNS.USDT0[EndpointId.OPTIMISM_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.OPTIMISM_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.OPTIMISM_V2_MAINNET],
                 ],
             },
             perPathOptionalDVNsThreshold: {
@@ -2717,8 +2810,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.OPTIMISM_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.OPTIMISM_V2_MAINNET],
-                DVNS.CANARY[EndpointId.OPTIMISM_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.OPTIMISM_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.OPTIMISM_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             perPathRequiredDVNs: {
                 [EndpointId.BERA_V2_MAINNET]: [DVNS.LZ_LABS[EndpointId.OPTIMISM_V2_MAINNET]],
             },
@@ -2727,7 +2824,7 @@ export const NETWORKS: NetworksConfig = {
                     DVNS.NETHERMIND[EndpointId.OPTIMISM_V2_MAINNET],
                     DVNS.BERA[EndpointId.OPTIMISM_V2_MAINNET],
                     DVNS.USDT0[EndpointId.OPTIMISM_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.OPTIMISM_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.OPTIMISM_V2_MAINNET],
                 ],
             },
             perPathOptionalDVNsThreshold: {
@@ -2747,20 +2844,22 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.ORDERLY_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.ORDERLY_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.ORDERLY_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.ORDERLY_V2_MAINNET], DVNS.LZ_LABS[EndpointId.ORDERLY_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.ORDERLY_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.ORDERLY_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.ORDERLY_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.ORDERLY_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.ORDERLY_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.ORDERLY_V2_MAINNET], DVNS.LZ_LABS[EndpointId.ORDERLY_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.ORDERLY_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.ORDERLY_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.ORDERLY_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2788,21 +2887,17 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.PEAQ_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.PEAQ_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.PEAQ_V2_MAINNET],
-                DVNS.CANARY[EndpointId.PEAQ_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.PEAQ_V2_MAINNET], DVNS.LZ_LABS[EndpointId.PEAQ_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.PEAQ_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.PEAQ_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.PEAQ_V2_MAINNET],
             sendCreditGasLimit: 90000n,
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.PEAQ_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.PEAQ_V2_MAINNET],
-                DVNS.CANARY[EndpointId.PEAQ_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.PEAQ_V2_MAINNET], DVNS.LZ_LABS[EndpointId.PEAQ_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.PEAQ_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.PEAQ_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.PEAQ_V2_MAINNET],
             taxiGasLimit: 190000n,
         },
@@ -2830,20 +2925,22 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.PLASMA_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.PLASMA_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.PLASMA_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.PLASMA_V2_MAINNET], DVNS.LZ_LABS[EndpointId.PLASMA_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.PLASMA_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.PLASMA_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.PLASMA_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.PLASMA_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.PLASMA_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.PLASMA_V2_MAINNET], DVNS.LZ_LABS[EndpointId.PLASMA_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.PLASMA_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.PLASMA_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.PLASMA_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2857,8 +2954,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.PLUMEPHOENIX_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.PLUMEPHOENIX_V2_MAINNET],
-                DVNS.CANARY[EndpointId.PLUMEPHOENIX_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.PLUMEPHOENIX_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.PLUMEPHOENIX_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.PLUMEPHOENIX_V2_MAINNET],
         },
         tokenMessaging: {
@@ -2866,8 +2967,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.PLUMEPHOENIX_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.PLUMEPHOENIX_V2_MAINNET],
-                DVNS.CANARY[EndpointId.PLUMEPHOENIX_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.PLUMEPHOENIX_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.PLUMEPHOENIX_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.PLUMEPHOENIX_V2_MAINNET],
             taxiGasLimit: 230000n,
         },
@@ -2895,11 +3000,12 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.POLYGON_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.POLYGON_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.POLYGON_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.POLYGON_V2_MAINNET], DVNS.LZ_LABS[EndpointId.POLYGON_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.POLYGON_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.POLYGON_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             perPathRequiredDVNs: {
                 [EndpointId.BERA_V2_MAINNET]: [DVNS.LZ_LABS[EndpointId.POLYGON_V2_MAINNET]],
             },
@@ -2908,7 +3014,7 @@ export const NETWORKS: NetworksConfig = {
                     DVNS.NETHERMIND[EndpointId.POLYGON_V2_MAINNET],
                     DVNS.BERA[EndpointId.POLYGON_V2_MAINNET],
                     DVNS.USDT0[EndpointId.POLYGON_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.POLYGON_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.POLYGON_V2_MAINNET],
                 ],
             },
             perPathOptionalDVNsThreshold: {
@@ -2918,11 +3024,12 @@ export const NETWORKS: NetworksConfig = {
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.POLYGON_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.POLYGON_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.POLYGON_V2_MAINNET], DVNS.LZ_LABS[EndpointId.POLYGON_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.POLYGON_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.POLYGON_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             perPathRequiredDVNs: {
                 [EndpointId.BERA_V2_MAINNET]: [DVNS.LZ_LABS[EndpointId.POLYGON_V2_MAINNET]],
             },
@@ -2931,7 +3038,7 @@ export const NETWORKS: NetworksConfig = {
                     DVNS.NETHERMIND[EndpointId.POLYGON_V2_MAINNET],
                     DVNS.BERA[EndpointId.POLYGON_V2_MAINNET],
                     DVNS.USDT0[EndpointId.POLYGON_V2_MAINNET],
-                    DVNS.CANARY[EndpointId.POLYGON_V2_MAINNET],
+                    DVNS.CANARY_SPONSORED[EndpointId.POLYGON_V2_MAINNET],
                 ],
             },
             perPathOptionalDVNsThreshold: {
@@ -2951,20 +3058,22 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.RAYLS_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.RAYLS_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.RAYLS_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.RAYLS_V2_MAINNET], DVNS.LZ_LABS[EndpointId.RAYLS_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.RAYLS_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.RAYLS_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.RAYLS_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.RAYLS_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.RAYLS_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.RAYLS_V2_MAINNET], DVNS.LZ_LABS[EndpointId.RAYLS_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.RAYLS_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.RAYLS_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.RAYLS_V2_MAINNET],
         },
         oneSigConfig: {
@@ -2978,8 +3087,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.REDBELLY_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.REDBELLY_V2_MAINNET],
-                DVNS.CANARY[EndpointId.REDBELLY_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.REDBELLY_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.REDBELLY_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.REDBELLY_V2_MAINNET],
         },
         tokenMessaging: {
@@ -2987,8 +3100,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.REDBELLY_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.REDBELLY_V2_MAINNET],
-                DVNS.CANARY[EndpointId.REDBELLY_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.REDBELLY_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.REDBELLY_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.REDBELLY_V2_MAINNET],
         },
         oneSigConfig: {
@@ -3002,8 +3119,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.ROOTSTOCK_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.ROOTSTOCK_V2_MAINNET],
-                DVNS.CANARY[EndpointId.ROOTSTOCK_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.ROOTSTOCK_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.ROOTSTOCK_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.ROOTSTOCK_V2_MAINNET],
         },
         tokenMessaging: {
@@ -3011,8 +3132,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.ROOTSTOCK_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.ROOTSTOCK_V2_MAINNET],
-                DVNS.CANARY[EndpointId.ROOTSTOCK_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.ROOTSTOCK_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.ROOTSTOCK_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.ROOTSTOCK_V2_MAINNET],
         },
         oneSigConfig: {
@@ -3039,20 +3164,22 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.SCROLL_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.SCROLL_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.SCROLL_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.SCROLL_V2_MAINNET], DVNS.LZ_LABS[EndpointId.SCROLL_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.SCROLL_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.SCROLL_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.SCROLL_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.SCROLL_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.SCROLL_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.SCROLL_V2_MAINNET], DVNS.LZ_LABS[EndpointId.SCROLL_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.SCROLL_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.SCROLL_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.SCROLL_V2_MAINNET],
         },
         oneSigConfig: {
@@ -3067,20 +3194,16 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.SEI_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.SEI_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.SEI_V2_MAINNET],
-                DVNS.CANARY[EndpointId.SEI_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.SEI_V2_MAINNET], DVNS.LZ_LABS[EndpointId.SEI_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.SEI_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.SEI_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.SEI_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.SEI_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.SEI_V2_MAINNET],
-                DVNS.CANARY[EndpointId.SEI_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.SEI_V2_MAINNET], DVNS.LZ_LABS[EndpointId.SEI_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.SEI_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.SEI_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.SEI_V2_MAINNET],
             // Sei raised SSTORE gas cost (proposal 109); large-compose taxis OOG at 150k
             taxiGasLimit: 250000n,
@@ -3109,20 +3232,22 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.STABLE_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.STABLE_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.STABLE_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.STABLE_V2_MAINNET], DVNS.LZ_LABS[EndpointId.STABLE_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.STABLE_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.STABLE_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.STABLE_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.STABLE_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.STABLE_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.STABLE_V2_MAINNET], DVNS.LZ_LABS[EndpointId.STABLE_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.STABLE_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.STABLE_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.STABLE_V2_MAINNET],
         },
         oneSigConfig: {
@@ -3134,20 +3259,22 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.STORY_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.STORY_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.STORY_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.STORY_V2_MAINNET], DVNS.LZ_LABS[EndpointId.STORY_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.STORY_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.STORY_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.STORY_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.STORY_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.STORY_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.STORY_V2_MAINNET], DVNS.LZ_LABS[EndpointId.STORY_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.STORY_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.STORY_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.STORY_V2_MAINNET],
         },
         oneSigConfig: {
@@ -3174,21 +3301,23 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.SOMNIA_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.SOMNIA_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.SOMNIA_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.SOMNIA_V2_MAINNET], DVNS.LZ_LABS[EndpointId.SOMNIA_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.SOMNIA_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.SOMNIA_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.SOMNIA_V2_MAINNET],
             sendCreditGasLimit: 1_000_000n + 20n * DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG.sendCreditGasLimit,
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.SOMNIA_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.SOMNIA_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.SOMNIA_V2_MAINNET], DVNS.LZ_LABS[EndpointId.SOMNIA_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.SOMNIA_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.SOMNIA_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.SOMNIA_V2_MAINNET],
             taxiGasLimit: 20n * DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG.taxiGasLimit,
         },
@@ -3216,20 +3345,22 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.SONEIUM_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.SONEIUM_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.SONEIUM_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.SONEIUM_V2_MAINNET], DVNS.LZ_LABS[EndpointId.SONEIUM_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.SONEIUM_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.SONEIUM_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.SONEIUM_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.SONEIUM_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.SONEIUM_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.SONEIUM_V2_MAINNET], DVNS.LZ_LABS[EndpointId.SONEIUM_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.SONEIUM_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.SONEIUM_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.SONEIUM_V2_MAINNET],
         },
         oneSigConfig: {
@@ -3256,20 +3387,22 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.SONIC_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.SONIC_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.SONIC_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.SONIC_V2_MAINNET], DVNS.LZ_LABS[EndpointId.SONIC_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.SONIC_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.SONIC_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.SONIC_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.SONIC_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.SONIC_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.SONIC_V2_MAINNET], DVNS.LZ_LABS[EndpointId.SONIC_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.SONIC_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.SONIC_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.SONIC_V2_MAINNET],
         },
         oneSigConfig: {
@@ -3299,8 +3432,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.SUBTENSOREVM_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.SUBTENSOREVM_V2_MAINNET],
-                DVNS.CANARY[EndpointId.SUBTENSOREVM_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.SUBTENSOREVM_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.SUBTENSOREVM_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.SUBTENSOREVM_V2_MAINNET],
         },
         tokenMessaging: {
@@ -3308,8 +3445,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.SUBTENSOREVM_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.SUBTENSOREVM_V2_MAINNET],
-                DVNS.CANARY[EndpointId.SUBTENSOREVM_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.SUBTENSOREVM_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.SUBTENSOREVM_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.SUBTENSOREVM_V2_MAINNET],
         },
         oneSigConfig: {
@@ -3320,20 +3461,22 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.TELOS_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.TELOS_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.TELOS_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.TELOS_V2_MAINNET], DVNS.LZ_LABS[EndpointId.TELOS_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.TELOS_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.TELOS_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.TELOS_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.TELOS_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.TELOS_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.TELOS_V2_MAINNET], DVNS.LZ_LABS[EndpointId.TELOS_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.TELOS_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.TELOS_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.TELOS_V2_MAINNET],
         },
         oneSigConfig: {
@@ -3360,21 +3503,23 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.TEMPO_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.TEMPO_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.TEMPO_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.TEMPO_V2_MAINNET], DVNS.LZ_LABS[EndpointId.TEMPO_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.TEMPO_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.TEMPO_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.TEMPO_V2_MAINNET],
             sendCreditGasLimit: 1_000_000n + 10n * DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG.sendCreditGasLimit,
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.TEMPO_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.TEMPO_V2_MAINNET],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.TEMPO_V2_MAINNET], DVNS.LZ_LABS[EndpointId.TEMPO_V2_MAINNET]],
+            optionalDVNs: [
                 DVNS.CANARY[EndpointId.TEMPO_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.TEMPO_V2_MAINNET],
             ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.TEMPO_V2_MAINNET],
             taxiGasLimit: 10n * DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG.taxiGasLimit,
         },
@@ -3389,8 +3534,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.UNICHAIN_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.UNICHAIN_V2_MAINNET],
-                DVNS.CANARY[EndpointId.UNICHAIN_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.UNICHAIN_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.UNICHAIN_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.UNICHAIN_V2_MAINNET],
         },
         tokenMessaging: {
@@ -3398,8 +3547,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.UNICHAIN_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.UNICHAIN_V2_MAINNET],
-                DVNS.CANARY[EndpointId.UNICHAIN_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.UNICHAIN_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.UNICHAIN_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.UNICHAIN_V2_MAINNET],
             taxiGasLimit: 350000n,
         },
@@ -3427,20 +3580,16 @@ export const NETWORKS: NetworksConfig = {
     [EndpointId.XDC_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.XDC_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.XDC_V2_MAINNET],
-                DVNS.CANARY[EndpointId.XDC_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.XDC_V2_MAINNET], DVNS.LZ_LABS[EndpointId.XDC_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.XDC_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.XDC_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.XDC_V2_MAINNET],
         },
         tokenMessaging: {
             ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.XDC_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.XDC_V2_MAINNET],
-                DVNS.CANARY[EndpointId.XDC_V2_MAINNET],
-            ],
+            requiredDVNs: [DVNS.NETHERMIND[EndpointId.XDC_V2_MAINNET], DVNS.LZ_LABS[EndpointId.XDC_V2_MAINNET]],
+            optionalDVNs: [DVNS.CANARY[EndpointId.XDC_V2_MAINNET], DVNS.CANARY_SPONSORED[EndpointId.XDC_V2_MAINNET]],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.XDC_V2_MAINNET],
         },
         oneSigConfig: {
@@ -3470,8 +3619,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.ZKCONSENSYS_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.ZKCONSENSYS_V2_MAINNET],
-                DVNS.CANARY[EndpointId.ZKCONSENSYS_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.ZKCONSENSYS_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.ZKCONSENSYS_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.ZKCONSENSYS_V2_MAINNET],
         },
         tokenMessaging: {
@@ -3479,8 +3632,12 @@ export const NETWORKS: NetworksConfig = {
             requiredDVNs: [
                 DVNS.NETHERMIND[EndpointId.ZKCONSENSYS_V2_MAINNET],
                 DVNS.LZ_LABS[EndpointId.ZKCONSENSYS_V2_MAINNET],
-                DVNS.CANARY[EndpointId.ZKCONSENSYS_V2_MAINNET],
             ],
+            optionalDVNs: [
+                DVNS.CANARY[EndpointId.ZKCONSENSYS_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.ZKCONSENSYS_V2_MAINNET],
+            ],
+            optionalDVNThreshold: 1,
             executor: EXECUTORS.LZ_LABS[EndpointId.ZKCONSENSYS_V2_MAINNET],
         },
         oneSigConfig: {
