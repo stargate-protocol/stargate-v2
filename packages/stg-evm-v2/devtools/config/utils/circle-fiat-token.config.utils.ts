@@ -40,7 +40,7 @@ export default async function buildCircleFiatTokenGraph(
     const getEnvironment = createGetHreByEid()
     const contractFactory = createContractFactory(getEnvironment)
     const getAssetAddresses = createGetAssetAddresses(getEnvironment)
-    const getStargateMultisigTestnet = createGetNamedAccount(getEnvironment)
+    const getNamedAccount = createGetNamedAccount(getEnvironment)
 
     const contracts = await Promise.all(
         validChains.map(async (chain) => {
@@ -61,12 +61,12 @@ export default async function buildCircleFiatTokenGraph(
             const stargateOnesig = getOneSigAddressMaybe(chain.eid)
             const assetAddresses = await getAssetAddresses(chain.eid, [tokenName])
 
-            // the role will be the stargate onesig if defined, otherwise it will be the testnet admin if it is a testnet chain
+            // Prefer Stargate OneSig and fall back to the deployer on testnet.
             const onesigRole =
                 stargateOnesig !== undefined
                     ? stargateOnesig
                     : stage === Stage.TESTNET
-                      ? await getStargateMultisigTestnet(chain.eid, 'tokenAdmin')
+                      ? await getNamedAccount(chain.eid, 'deployer')
                       : undefined
             return {
                 contract: getContractWithEid(chain.eid, {
