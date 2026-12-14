@@ -22,6 +22,5 @@ unwire:
     direction: from
     allowed_peers:
       - manta-mainnet
-      - nibiru-mainnet
     deprecated_peers:
       - scroll-mainnet

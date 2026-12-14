@@ -28,8 +28,8 @@ unwire:
     direction: to
     allowed_peers:
       - abstract-mainnet
-      - nibiru-mainnet
     deprecated_peers:
       - manta-mainnet
       - opn-mainnet
       - scroll-mainnet
+      - nibiru-mainnet
