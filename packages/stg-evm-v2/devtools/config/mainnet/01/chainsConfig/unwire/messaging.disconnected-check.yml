@@ -156,6 +156,26 @@ deprecated_eids:
     notes: >
       Shut down (PR #616) — had a USDC OFT.
       Was connected to all active chains at the time of shutdown (* -> Horizen already unwired in PR #615).
+  - eid: 30214
+    chain: scroll-mainnet
+    notes: >
+      Shut down (this PR) — had native ETH and USDC pools.
+      Was connected to all active chains at the time of shutdown (Scroll -> * already unwired in PR #624).
+  - eid: 30217
+    chain: manta-mainnet
+    notes: >
+      Shut down (this PR) — had a native ETH pool.
+      Was connected to all active chains at the time of shutdown (Manta -> * already unwired in PR #624).
+  - eid: 30369
+    chain: nibiru-mainnet
+    notes: >
+      Shut down (this PR) — had ETH, USDC and USDT OFTs.
+      Was connected to all active chains at the time of shutdown (* -> Nibiru already unwired in PR #624).
+  - eid: 30464
+    chain: opn-mainnet
+    notes: >
+      Shut down (this PR) — had a USDC OFT.
+      Was connected to all active chains at the time of shutdown (* -> OPN already unwired in PR #624).
 # active_chains:
 #   - ethereum-mainnet
 #   - arbitrum-mainnet
