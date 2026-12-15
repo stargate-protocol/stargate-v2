@@ -425,14 +425,6 @@ const networks: NetworksUserConfig = {
         oneSigConfig: getOneSigConfig(EndpointId.KLAYTN_V2_MAINNET),
         timeout: DEFAULT_NETWORK_TIMEOUT,
     },
-    'manta-mainnet': {
-        eid: EndpointId.MANTA_V2_MAINNET,
-        url: process.env.RPC_URL_MANTA_MAINNET || 'https://pacific-rpc.manta.network/http',
-        accounts: mainnetAccounts,
-        safeConfig: getSafeConfig(EndpointId.MANTA_V2_MAINNET),
-        oneSigConfig: getOneSigConfig(EndpointId.MANTA_V2_MAINNET),
-        timeout: DEFAULT_NETWORK_TIMEOUT,
-    },
     'mantle-mainnet': {
         eid: EndpointId.MANTLE_V2_MAINNET,
         url: process.env.RPC_URL_MANTLE_MAINNET || 'https://mantle-mainnet.public.blastapi.io',
@@ -463,14 +455,6 @@ const networks: NetworksUserConfig = {
         oneSigConfig: getOneSigConfig(EndpointId.MODE_V2_MAINNET),
         timeout: DEFAULT_NETWORK_TIMEOUT,
     },
-    'nibiru-mainnet': {
-        eid: EndpointId.NIBIRU_V2_MAINNET,
-        url: process.env.RPC_URL_NIBIRU_MAINNET || 'https://evm-rpc.nibiru.fi',
-        accounts: mainnetAccounts,
-        safeConfig: getSafeConfig(EndpointId.NIBIRU_V2_MAINNET),
-        oneSigConfig: getOneSigConfig(EndpointId.NIBIRU_V2_MAINNET),
-        timeout: DEFAULT_NETWORK_TIMEOUT,
-    },
     'og-mainnet': {
         eid: EndpointId.OG_V2_MAINNET,
         url: process.env.RPC_URL_OG_MAINNET || 'https://evmrpc.0g.ai',
@@ -485,16 +469,6 @@ const networks: NetworksUserConfig = {
         safeConfig: getSafeConfig(EndpointId.OPBNB_V2_MAINNET),
         oneSigConfig: getOneSigConfig(EndpointId.OPBNB_V2_MAINNET),
         timeout: DEFAULT_NETWORK_TIMEOUT,
-    },
-    'opn-mainnet': {
-        eid: EndpointId.OPN_V2_MAINNET,
-        url: process.env.RPC_URL_OPN_MAINNET || 'https://mainnet-rpc.iopn.tech',
-        accounts: mainnetAccounts,
-        oneSigConfig: getOneSigConfig(EndpointId.OPN_V2_MAINNET),
-        timeout: DEFAULT_NETWORK_TIMEOUT,
-        // OPN enforces EIP-7623 floor data gas: estimated gas limit falls below the
-        // calldata floor cost, so the node rejects the tx. Bump the estimate to clear the floor.
-        gasMultiplier: 3,
     },
     'optimism-mainnet': {
         eid: EndpointId.OPTIMISM_V2_MAINNET,
@@ -563,14 +537,6 @@ const networks: NetworksUserConfig = {
         accounts: mainnetAccounts,
         safeConfig: getSafeConfig(EndpointId.ROOTSTOCK_V2_MAINNET),
         oneSigConfig: getOneSigConfig(EndpointId.ROOTSTOCK_V2_MAINNET),
-        timeout: DEFAULT_NETWORK_TIMEOUT,
-    },
-    'scroll-mainnet': {
-        eid: EndpointId.SCROLL_V2_MAINNET,
-        url: process.env.RPC_URL_SCROLL_MAINNET || 'https://scroll.api.onfinality.io/public',
-        accounts: mainnetAccounts,
-        safeConfig: getSafeConfig(EndpointId.SCROLL_V2_MAINNET),
-        oneSigConfig: getOneSigConfig(EndpointId.SCROLL_V2_MAINNET),
         timeout: DEFAULT_NETWORK_TIMEOUT,
     },
     'sei-mainnet': {
