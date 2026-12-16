@@ -30,6 +30,8 @@ import '@layerzerolabs/toolbox-hardhat'
 
 import '@typechain/hardhat'
 
+import './devtools/endpoint-deployments.cjs'
+
 // Devtools-specific tasks
 import './devtools/tasks'
 
