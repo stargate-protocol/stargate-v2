@@ -628,6 +628,13 @@ const networks: NetworksUserConfig = {
         oneSigConfig: getOneSigConfig(EndpointId.SUBTENSOREVM_V2_MAINNET),
         timeout: DEFAULT_NETWORK_TIMEOUT,
     },
+    'telcoin-mainnet': {
+        eid: EndpointId.TELCOIN_V2_MAINNET,
+        url: process.env.RPC_URL_TELCOIN_MAINNET || 'https://rpc.oprail.com',
+        accounts: mainnetAccounts,
+        oneSigConfig: getOneSigConfig(EndpointId.TELCOIN_V2_MAINNET),
+        timeout: DEFAULT_NETWORK_TIMEOUT,
+    },
     'telos-mainnet': {
         eid: EndpointId.TELOS_V2_MAINNET,
         url: process.env.RPC_URL_TELOS_MAINNET || 'https://rpc.telos.net',

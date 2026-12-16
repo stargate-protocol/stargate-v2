@@ -74,6 +74,7 @@ export const DVNS = {
         [EndpointId.STABLE_V2_MAINNET]: '0x9bcd17a654bffaa6f8fea38d19661a7210e22196',
         [EndpointId.STORY_V2_MAINNET]: '0xdd7b5e1db4aafd5c8ec3b764efb8ed265aa5445b',
         [EndpointId.SUBTENSOREVM_V2_MAINNET]: '0x8d77d35604a9f37f488e41d1d916b2a0088f82dd',
+        [EndpointId.TELCOIN_V2_MAINNET]: '0x45e8ef56307162abf75da38ef42d9d87b3091562',
         [EndpointId.TELOS_V2_MAINNET]: '0x809cde2afcf8627312e87a6a7bbffab3f8f347c7',
         [EndpointId.TEMPO_V2_MAINNET]: '0x0d875bd6c833cedef7fca4fe154d023cdb8eb1cb',
         [EndpointId.UNICHAIN_V2_MAINNET]: '0x25e0e650a78e6304a3983fc4b7ffc6544b1beea6',
@@ -131,6 +132,7 @@ export const DVNS = {
         [EndpointId.STABLE_V2_MAINNET]: '0x9c061c9a4782294eef65ef28cb88233a987f4bdd',
         [EndpointId.STORY_V2_MAINNET]: '0x9c061c9a4782294eef65ef28cb88233a987f4bdd',
         [EndpointId.SUBTENSOREVM_V2_MAINNET]: '0x282b3386571f7f794450d5789911a9804fa346b4',
+        [EndpointId.TELCOIN_V2_MAINNET]: '0x8d77d35604a9f37f488e41d1d916b2a0088f82dd',
         [EndpointId.TELOS_V2_MAINNET]: '0x3c5575898f59c097681d1fc239c2c6ad36b7b41c',
         [EndpointId.TEMPO_V2_MAINNET]: '0x76faff60799021b301b45dc1bbede53f261f9961',
         [EndpointId.UNICHAIN_V2_MAINNET]: '0x282b3386571f7f794450d5789911a9804fa346b4',
@@ -206,6 +208,7 @@ export const DVNS = {
         [EndpointId.STABLE_V2_MAINNET]: '0x003853cf57b7c769e6ce798dee268574e3e4a2a3',
         [EndpointId.STORY_V2_MAINNET]: '0x83ca83a27607984613f56aef3880d27f0100f338',
         [EndpointId.SUBTENSOREVM_V2_MAINNET]: '0xccdebdb5acfd6ae062859ac66653b10ed77586c2',
+        [EndpointId.TELCOIN_V2_MAINNET]: '0x65ab7835d45e34d035a13911e33ff8a86c5b4382',
         [EndpointId.TELOS_V2_MAINNET]: '0x1af9cbccb874f900bef791d2c3dabbfed4046b2f',
         [EndpointId.TEMPO_V2_MAINNET]: '0xe23dc7996e569cdae276021dbd654289ff85242e',
         [EndpointId.UNICHAIN_V2_MAINNET]: '0x06bd01bfa19ac2c1974cb7a36dde44ce1068a8c5',
@@ -269,6 +272,7 @@ export const EXECUTORS = {
         [EndpointId.STABLE_V2_MAINNET]: '0x4208D6E27538189bB48E603D6123A94b8Abe0A0b',
         [EndpointId.STORY_V2_MAINNET]: '0x41Bdb4aa4A63a5b2Efc531858d3118392B1A1C3d',
         [EndpointId.SUBTENSOREVM_V2_MAINNET]: '0x4208D6E27538189bB48E603D6123A94b8Abe0A0b',
+        [EndpointId.TELCOIN_V2_MAINNET]: '0xcbf98e107f750042ffa4c95872e7f3abc35b21b6',
         [EndpointId.TELOS_V2_MAINNET]: '0x1785c94d31E3E3Ab1079e7ca8a9fbDf33EEf9dd5',
         [EndpointId.TEMPO_V2_MAINNET]: '0xf851abCa1d0fD1Df8eAba6de466a102996b7d7B2',
         [EndpointId.UNICHAIN_V2_MAINNET]: '0x4208D6E27538189bB48E603D6123A94b8Abe0A0b',
@@ -469,6 +473,11 @@ export const ASSETS: Record<TokenName, AssetConfig> = {
                 type: StargateType.Oft,
             },
             [EndpointId.STORY_V2_MAINNET]: {
+                symbol: 'WETH',
+                name: 'WETH',
+                type: StargateType.Oft,
+            },
+            [EndpointId.TELCOIN_V2_MAINNET]: {
                 symbol: 'WETH',
                 name: 'WETH',
                 type: StargateType.Oft,
@@ -900,6 +909,10 @@ export const ASSETS: Record<TokenName, AssetConfig> = {
                 type: StargateType.Oft,
                 address: '0x9001dbe4D68d36ab87923A2a9Dfb0c745fd25001',
             },
+            [EndpointId.TELCOIN_V2_MAINNET]: {
+                type: StargateType.Oft,
+                address: '0x8a2B28364102Bea189D99A475C494330Ef2bDD0B',
+            },
             [EndpointId.TELOS_V2_MAINNET]: {
                 type: StargateType.Oft,
                 address: '0xF1815bd50389c46847f0Bda824eC8da914045D14',
@@ -1108,6 +1121,7 @@ export const OFT_WRAPPER: OftWrapperConfig = {
         [EndpointId.STABLE_V2_MAINNET]: {},
         [EndpointId.STORY_V2_MAINNET]: {},
         [EndpointId.SUBTENSOREVM_V2_MAINNET]: {},
+        [EndpointId.TELCOIN_V2_MAINNET]: {},
         [EndpointId.TELOS_V2_MAINNET]: {},
         [EndpointId.TEMPO_V2_MAINNET]: {},
         [EndpointId.UNICHAIN_V2_MAINNET]: {},
@@ -3315,6 +3329,30 @@ export const NETWORKS: NetworksConfig = {
         oneSigConfig: {
             oneSigAddress: '0x349c9b918a02e81d0a358eaac9c63f902d95e2da',
             oneSigUrl: `${process.env.BASE_ONE_SIG_URL_MAINNET}/subtensorevm`,
+        },
+    },
+    [EndpointId.TELCOIN_V2_MAINNET]: {
+        creditMessaging: {
+            ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
+            requiredDVNs: [
+                DVNS.NETHERMIND[EndpointId.TELCOIN_V2_MAINNET],
+                DVNS.LZ_LABS[EndpointId.TELCOIN_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.TELCOIN_V2_MAINNET],
+            ],
+            executor: EXECUTORS.LZ_LABS[EndpointId.TELCOIN_V2_MAINNET],
+        },
+        tokenMessaging: {
+            ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
+            requiredDVNs: [
+                DVNS.NETHERMIND[EndpointId.TELCOIN_V2_MAINNET],
+                DVNS.LZ_LABS[EndpointId.TELCOIN_V2_MAINNET],
+                DVNS.CANARY_SPONSORED[EndpointId.TELCOIN_V2_MAINNET],
+            ],
+            executor: EXECUTORS.LZ_LABS[EndpointId.TELCOIN_V2_MAINNET],
+        },
+        oneSigConfig: {
+            oneSigAddress: '0xEfC4A0061AF1789d231d1F3C88f3560506D73327',
+            oneSigUrl: `${process.env.BASE_ONE_SIG_URL_MAINNET}/telcoin`,
         },
     },
     [EndpointId.TELOS_V2_MAINNET]: {
