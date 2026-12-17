@@ -1,5 +1,11 @@
 # @stargatefinance/stg-evm-sdk-v2
 
+## 4.0.1
+
+### Patch Changes
+
+- 85137c3: Add Telcoin mainnet configuration for Hydra USDC.e and WETH.
+
 ## 4.0.0
 
 ### Major Changes

@@ -1,5 +1,14 @@
 # @stargatefinance/stg-devtools-v2
 
+## 15.0.0
+
+### Patch Changes
+
+- Updated dependencies [348621c]
+- Updated dependencies [e435c01]
+- Updated dependencies [85137c3]
+  - @stargatefinance/stg-definitions-v2@12.0.0
+
 ## 14.0.0
 
 ### Major Changes
