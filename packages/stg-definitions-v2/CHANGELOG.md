@@ -1,5 +1,18 @@
 # @stargatefinance/stg-definitions-v2
 
+## 12.0.0
+
+### Major Changes
+
+- e435c01: Use Canary Sponsored in place of Canary for mainnet CreditMessaging and TokenMessaging, including existing per-path DVN overrides.
+
+  Remove the `DVNS.CANARY` address list. Consumers looking up Canary Sponsored addresses should use `DVNS.CANARY_SPONSORED`.
+
+### Patch Changes
+
+- 348621c: Raise Sei TAXI lzReceive gas to 250k
+- 85137c3: Add Telcoin mainnet configuration for Hydra USDC.e and WETH.
+
 ## 11.0.0
 
 ### Major Changes
