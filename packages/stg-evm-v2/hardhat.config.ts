@@ -30,6 +30,8 @@ import '@layerzerolabs/toolbox-hardhat'
 
 import '@typechain/hardhat'
 
+import './devtools/endpoint-deployments.cjs'
+
 // Devtools-specific tasks
 import './devtools/tasks'
 
@@ -626,6 +628,13 @@ const networks: NetworksUserConfig = {
         url: process.env.RPC_URL_SUBTENSOREVM_MAINNET || 'https://lite.chain.opentensor.ai',
         accounts: mainnetAccounts,
         oneSigConfig: getOneSigConfig(EndpointId.SUBTENSOREVM_V2_MAINNET),
+        timeout: DEFAULT_NETWORK_TIMEOUT,
+    },
+    'telcoin-mainnet': {
+        eid: EndpointId.TELCOIN_V2_MAINNET,
+        url: process.env.RPC_URL_TELCOIN_MAINNET || 'https://rpc.oprail.com',
+        accounts: mainnetAccounts,
+        oneSigConfig: getOneSigConfig(EndpointId.TELCOIN_V2_MAINNET),
         timeout: DEFAULT_NETWORK_TIMEOUT,
     },
     'telos-mainnet': {

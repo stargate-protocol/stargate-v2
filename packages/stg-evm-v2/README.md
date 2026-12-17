@@ -32,6 +32,13 @@ preserving existing values and leaving them zero/unset on new deployments.
 `queueCapacity: 512` is kept because the constructor requires it. Bus storage is
 not initialized.
 
+## LayerZero endpoints
+
+The Hardhat deployment lookup uses existing `EndpointV2` records when available. For mainnets and testnets without a record,
+it resolves the address by LayerZero endpoint ID through the pinned `@layerzerolabs/lz-contract-addresses` package.
+The lookup runs in memory and uses the ABI from the installed contract artifacts. Update the address package when adding
+a chain that is missing from its snapshot.
+
 ## Architecture
 Stargates on each chain provide sending and receiving functionality through a series of contracts. The cross-chain protocol is Layer Zero,
 and the entry-point or landing point for messages is an OApp. In particular, Stargate has multiple layers described as follows:
