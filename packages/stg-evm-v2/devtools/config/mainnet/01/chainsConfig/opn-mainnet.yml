@@ -14,6 +14,8 @@ unwire:
     direction: both
     allowed_peers:
       - opn-mainnet
+      - iota-mainnet
+      - telcoin-mainnet
     deprecated_peers:
       - abstract-mainnet
       - manta-mainnet
@@ -23,6 +25,8 @@ unwire:
     direction: both
     allowed_peers:
       - opn-mainnet
+      - iota-mainnet
+      - telcoin-mainnet
     deprecated_peers:
       - abstract-mainnet
       - manta-mainnet
