@@ -50,13 +50,10 @@ export const DVNS = {
         [EndpointId.ISLANDER_V2_MAINNET]: '0x70bf42c69173d6e33b834f59630dac592c70b369',
         [EndpointId.KAVA_V2_MAINNET]: '0x6a4C9096F162f0ab3C0517B0a40dc1CE44785e16',
         [EndpointId.KLAYTN_V2_MAINNET]: '0x6a4C9096F162f0ab3C0517B0a40dc1CE44785e16',
-        [EndpointId.MANTA_V2_MAINNET]: '0x247624e2143504730aec22912ed41f092498bef2',
         [EndpointId.MANTLE_V2_MAINNET]: '0xB19A9370D404308040A9760678c8Ca28aFfbbb76',
         [EndpointId.MEMECORE_V2_MAINNET]: '0x6f1f46307a55c2ef70fa3f1b4f01a02813e81bfb',
         [EndpointId.MOCA_V2_MAINNET]: '0xabc9b1819cc4d9846550f928b985993cf6240439',
-        [EndpointId.NIBIRU_V2_MAINNET]: '0xdd7b5e1db4aafd5c8ec3b764efb8ed265aa5445b',
         [EndpointId.OG_V2_MAINNET]: '0x95729ea44326f8add8a9b1d987279dbdc1dd3dff',
-        [EndpointId.OPN_V2_MAINNET]: '0x6f1f46307a55c2ef70fa3f1b4f01a02813e81bfb',
         [EndpointId.OPTIMISM_V2_MAINNET]: '0xa7b5189bcA84Cd304D8553977c7C614329750d99',
         [EndpointId.ORDERLY_V2_MAINNET]: '0x6a4c9096f162f0ab3c0517b0a40dc1ce44785e16',
         [EndpointId.PEAQ_V2_MAINNET]: '0x725fafe20b74ff6f88daea0c506190a8f1037635',
@@ -66,7 +63,6 @@ export const DVNS = {
         [EndpointId.RAYLS_V2_MAINNET]: '0x8d77d35604a9f37f488e41d1d916b2a0088f82dd',
         [EndpointId.REDBELLY_V2_MAINNET]: '0x6d4fc4bd9f9c29086e2aa67d4c81f32d2e0f285c',
         [EndpointId.ROOTSTOCK_V2_MAINNET]: '0x05aaefdf9db6e0f7d27fa3b6ee099edb33da029e',
-        [EndpointId.SCROLL_V2_MAINNET]: '0x446755349101cB20c582C224462c3912d3584dCE',
         [EndpointId.SEI_V2_MAINNET]: '0xd24972c11f91c1bb9eaee97ec96bb9c33cf7af24',
         [EndpointId.SOMNIA_V2_MAINNET]: '0x5fa12ebc08e183c1f5d44678cf897edefe68738b',
         [EndpointId.SONEIUM_V2_MAINNET]: '0x5cc4e4d2cdf15795dc5ea383b8768ec91a587719',
@@ -108,13 +104,10 @@ export const DVNS = {
         [EndpointId.ISLANDER_V2_MAINNET]: '0x6788f52439aca6bff597d3eec2dc9a44b8fee842',
         [EndpointId.KAVA_V2_MAINNET]: '0x2d40a7b66f776345cf763c8ebb83199cd285e7a3',
         [EndpointId.KLAYTN_V2_MAINNET]: '0xc80233ad8251e668becbc3b0415707fc7075501e',
-        [EndpointId.MANTA_V2_MAINNET]: '0xa09db5142654e3eb5cf547d66833fae7097b21c3',
         [EndpointId.MANTLE_V2_MAINNET]: '0x28b6140ead70cb2fb669705b3598ffb4beaa060b',
         [EndpointId.MEMECORE_V2_MAINNET]: '0xf835af1dcea24c255149e0ad7c9ff1a5e8611fa2',
         [EndpointId.MOCA_V2_MAINNET]: '0x282b3386571f7f794450d5789911a9804fa346b4',
-        [EndpointId.NIBIRU_V2_MAINNET]: '0x5727e81a40015961145330d91cc27b5e189ff3e1',
         [EndpointId.OG_V2_MAINNET]: '0x6788f52439aca6bff597d3eec2dc9a44b8fee842',
-        [EndpointId.OPN_V2_MAINNET]: '0x8d77d35604a9f37f488e41d1d916b2a0088f82dd',
         [EndpointId.OPTIMISM_V2_MAINNET]: '0x6a02d83e8d433304bba74ef1c427913958187142',
         [EndpointId.ORDERLY_V2_MAINNET]: '0xf53857dbc0d2c59d5666006ec200cba2936b8c35',
         [EndpointId.PEAQ_V2_MAINNET]: '0x6788f52439aca6bff597d3eec2dc9a44b8fee842',
@@ -124,7 +117,6 @@ export const DVNS = {
         [EndpointId.RAYLS_V2_MAINNET]: '0x396dc0a78f789586e2982fccd830c5954c193f3c',
         [EndpointId.REDBELLY_V2_MAINNET]: '0x282b3386571f7f794450d5789911a9804fa346b4',
         [EndpointId.ROOTSTOCK_V2_MAINNET]: '0x6788f52439aca6bff597d3eec2dc9a44b8fee842',
-        [EndpointId.SCROLL_V2_MAINNET]: '0xbe0d08a85eebfcc6eda0a843521f7cbb1180d2e2',
         [EndpointId.SEI_V2_MAINNET]: '0x6788f52439aca6bff597d3eec2dc9a44b8fee842',
         [EndpointId.SOMNIA_V2_MAINNET]: '0x282b3386571f7f794450d5789911a9804fa346b4',
         [EndpointId.SONEIUM_V2_MAINNET]: '0xfdfa2330713a8e2eac6e4f15918f11937ffa4dbe',
@@ -184,13 +176,10 @@ export const DVNS = {
         [EndpointId.ISLANDER_V2_MAINNET]: '0xc033f93157a5a2a0ea1c4fddb673315737c87ea5',
         [EndpointId.KAVA_V2_MAINNET]: '0x4702e2cfa0224ccc6a1073fc7838c7d2dfee66da',
         [EndpointId.KLAYTN_V2_MAINNET]: '0x38f5e988234665d6307262ed6fa2057c7e7315e6',
-        [EndpointId.MANTA_V2_MAINNET]: '0xbe57e9e7d9eb16b92c6383792abe28d64a18c0f1',
         [EndpointId.MANTLE_V2_MAINNET]: '0xcc2697009ac9c3bedfa5438cd92c033e4f310f82',
         [EndpointId.MEMECORE_V2_MAINNET]: '0x5fddd320a1e29bb466fa635661b125d51d976f92',
         [EndpointId.MOCA_V2_MAINNET]: '0xf0159a62617b98308793ac7395af673242a1cdac',
-        [EndpointId.NIBIRU_V2_MAINNET]: '0xbb78ee9aa83e3c4c6255413eb74a888b31aed52c',
         [EndpointId.OG_V2_MAINNET]: '0xaef9e69b57041f3db7c3c1e91d3c2d65a1cae37d',
-        [EndpointId.OPN_V2_MAINNET]: '0xd841a741addcb6dea735d3b8c9faf96ba3f3d30d',
         [EndpointId.OPTIMISM_V2_MAINNET]: '0x4be02c7e81bcd78ead40aac095a2115541f86c52',
         [EndpointId.ORDERLY_V2_MAINNET]: '0xb212750bc22d26499dabf3ffe2ba1931dc3af3e1',
         [EndpointId.PEAQ_V2_MAINNET]: '0x12dc44912b4715cfd73aadfb14ad8d2d2ed60f59',
@@ -200,7 +189,6 @@ export const DVNS = {
         [EndpointId.RAYLS_V2_MAINNET]: '0x051820c894fd8864247b001d3ec48a40ecefe896',
         [EndpointId.REDBELLY_V2_MAINNET]: '0xe3109707aaac00f16a5a736b418a9e5104e23f21',
         [EndpointId.ROOTSTOCK_V2_MAINNET]: '0xa276bff946dc76e415d49fa16bba3e2d8e70e15b',
-        [EndpointId.SCROLL_V2_MAINNET]: '0xe81d43f3a41c9a4901cda66165aba3a397827b69',
         [EndpointId.SEI_V2_MAINNET]: '0xff7a69c1a5a887e15183f064cab571d111fb3dec',
         [EndpointId.SOMNIA_V2_MAINNET]: '0x74c95cf31d4acc69a3b5193535aea15930a973ab',
         [EndpointId.SONEIUM_V2_MAINNET]: '0x4c745c8fba0633f7f4c0c481cbe1fd5f8c2f9047',
@@ -248,13 +236,10 @@ export const EXECUTORS = {
         [EndpointId.ISLANDER_V2_MAINNET]: '0xa20DB4Ffe74A31D17fc24BD32a7DD7555441058e',
         [EndpointId.KAVA_V2_MAINNET]: '0x41ED8065dd9bC6c0caF21c39766eDCBA0F21851c',
         [EndpointId.KLAYTN_V2_MAINNET]: '0xe149187a987F129FD3d397ED04a60b0b89D1669f',
-        [EndpointId.MANTA_V2_MAINNET]: '0x8DD9197E51dC6082853aD71D35912C53339777A7',
         [EndpointId.MANTLE_V2_MAINNET]: '0x4Fc3f4A38Acd6E4cC0ccBc04B3Dd1CCAeFd7F3Cd',
         [EndpointId.MEMECORE_V2_MAINNET]: '0x4208D6E27538189bB48E603D6123A94b8Abe0A0b',
         [EndpointId.MOCA_V2_MAINNET]: '0x4208D6E27538189bB48E603D6123A94b8Abe0A0b',
-        [EndpointId.NIBIRU_V2_MAINNET]: '0x6A02D83e8d433304bba74EF1c427913958187142',
         [EndpointId.OG_V2_MAINNET]: '0xa20DB4Ffe74A31D17fc24BD32a7DD7555441058e',
-        [EndpointId.OPN_V2_MAINNET]: '0x4208d6e27538189bb48e603d6123a94b8abe0a0b',
         [EndpointId.OPTIMISM_V2_MAINNET]: '0x2D2ea0697bdbede3F01553D2Ae4B8d0c486B666e',
         [EndpointId.ORDERLY_V2_MAINNET]: '0x1aCe9DD1BC743aD036eF2D92Af42Ca70A1159df5',
         [EndpointId.PEAQ_V2_MAINNET]: '0xcCE466a522984415bC91338c232d98869193D46e',
@@ -264,7 +249,6 @@ export const EXECUTORS = {
         [EndpointId.RAYLS_V2_MAINNET]: '0x4208D6E27538189bB48E603D6123A94b8Abe0A0b',
         [EndpointId.REDBELLY_V2_MAINNET]: '0x4208D6E27538189bB48E603D6123A94b8Abe0A0b',
         [EndpointId.ROOTSTOCK_V2_MAINNET]: '0xa20DB4Ffe74A31D17fc24BD32a7DD7555441058e',
-        [EndpointId.SCROLL_V2_MAINNET]: '0x581b26F362AD383f7B51eF8A165Efa13DDe398a4',
         [EndpointId.SEI_V2_MAINNET]: '0xc097ab8CD7b053326DFe9fB3E3a31a0CCe3B526f',
         [EndpointId.SOMNIA_V2_MAINNET]: '0x4208D6E27538189bB48E603D6123A94b8Abe0A0b',
         [EndpointId.SONEIUM_V2_MAINNET]: '0xAE3C661292bb4D0AEEe0588b4404778DF1799EE6',
@@ -393,9 +377,6 @@ export const ASSETS: Record<TokenName, AssetConfig> = {
                 name: 'WETH',
                 type: StargateType.Oft,
             },
-            [EndpointId.MANTA_V2_MAINNET]: {
-                type: StargateType.Native,
-            },
             [EndpointId.MANTLE_V2_MAINNET]: {
                 symbol: 'WETH',
                 name: 'WETH',
@@ -403,11 +384,6 @@ export const ASSETS: Record<TokenName, AssetConfig> = {
                 address: '0xdEAddEaDdeadDEadDEADDEAddEADDEAddead1111',
             },
             [EndpointId.MOCA_V2_MAINNET]: {
-                symbol: 'WETH',
-                name: 'WETH',
-                type: StargateType.Oft,
-            },
-            [EndpointId.NIBIRU_V2_MAINNET]: {
                 symbol: 'WETH',
                 name: 'WETH',
                 type: StargateType.Oft,
@@ -450,9 +426,6 @@ export const ASSETS: Record<TokenName, AssetConfig> = {
                 symbol: 'WETH',
                 name: 'WETH',
                 type: StargateType.Oft,
-            },
-            [EndpointId.SCROLL_V2_MAINNET]: {
-                type: StargateType.Native,
             },
             [EndpointId.SEI_V2_MAINNET]: {
                 symbol: 'WETH',
@@ -619,10 +592,6 @@ export const ASSETS: Record<TokenName, AssetConfig> = {
             [EndpointId.MANTLE_V2_MAINNET]: {
                 type: StargateType.Pool,
                 address: '0x201EBa5CC46D216Ce6DC03F6a759e8E766e956aE',
-            },
-            [EndpointId.NIBIRU_V2_MAINNET]: {
-                type: StargateType.Oft,
-                address: '0x43F2376D5D03553aE72F4A8093bbe9de4336EB08',
             },
             [EndpointId.OG_V2_MAINNET]: {
                 type: StargateType.Oft,
@@ -832,17 +801,9 @@ export const ASSETS: Record<TokenName, AssetConfig> = {
                 type: StargateType.Oft,
                 address: '0x9560AbcCAfC1159A8772AFef9Ae85d455454a6aA',
             },
-            [EndpointId.NIBIRU_V2_MAINNET]: {
-                type: StargateType.Oft,
-                address: '0x0829F361A05D993d5CEb035cA6DF3446b060970b',
-            },
             [EndpointId.OG_V2_MAINNET]: {
                 type: StargateType.Oft,
                 address: '0x8a2B28364102Bea189D99A475C494330Ef2bDD0B',
-            },
-            [EndpointId.OPN_V2_MAINNET]: {
-                type: StargateType.Oft,
-                address: '0x08C49257767c1f92634A9cDbF0663Af0356a472A',
             },
             [EndpointId.OPTIMISM_V2_MAINNET]: {
                 address: '0x0b2c639c533813f4aa9d7837caf62653d097ff85',
@@ -875,11 +836,6 @@ export const ASSETS: Record<TokenName, AssetConfig> = {
             [EndpointId.ROOTSTOCK_V2_MAINNET]: {
                 type: StargateType.Oft,
                 address: '0x74c9f2b00581f1b11aa7ff05aa9f608b7389de67',
-            },
-            [EndpointId.SCROLL_V2_MAINNET]: {
-                address: '0x06efdbff2a14a7c8e15944d1f4a48f9f95f663a4',
-                type: StargateType.Pool,
-                symbol: 'USDC.e',
             },
             [EndpointId.SEI_V2_MAINNET]: {
                 address: '0x3894085Ef7Ff0f0aeDf52E2A2704928d1Ec074F1',
@@ -1095,15 +1051,12 @@ export const OFT_WRAPPER: OftWrapperConfig = {
         [EndpointId.ISLANDER_V2_MAINNET]: {},
         [EndpointId.KAVA_V2_MAINNET]: {},
         [EndpointId.KLAYTN_V2_MAINNET]: {},
-        [EndpointId.MANTA_V2_MAINNET]: {},
         [EndpointId.MANTLE_V2_MAINNET]: {},
         [EndpointId.MEMECORE_V2_MAINNET]: {},
         [EndpointId.MOCA_V2_MAINNET]: {},
         [EndpointId.MODE_V2_MAINNET]: {},
-        [EndpointId.NIBIRU_V2_MAINNET]: {},
         [EndpointId.OG_V2_MAINNET]: {},
         [EndpointId.OPBNB_V2_MAINNET]: {},
-        [EndpointId.OPN_V2_MAINNET]: {},
         [EndpointId.OPTIMISM_V2_MAINNET]: {},
         [EndpointId.ORDERLY_V2_MAINNET]: {},
         [EndpointId.PEAQ_V2_MAINNET]: {},
@@ -1113,7 +1066,6 @@ export const OFT_WRAPPER: OftWrapperConfig = {
         [EndpointId.RAYLS_V2_MAINNET]: {},
         [EndpointId.REDBELLY_V2_MAINNET]: {},
         [EndpointId.ROOTSTOCK_V2_MAINNET]: {},
-        [EndpointId.SCROLL_V2_MAINNET]: {},
         [EndpointId.SEI_V2_MAINNET]: {},
         [EndpointId.SOMNIA_V2_MAINNET]: {},
         [EndpointId.SONEIUM_V2_MAINNET]: {},
@@ -1204,9 +1156,6 @@ export const REWARDS: RewardsConfig = {
             [EndpointId.POLYGON_V2_MAINNET]: {
                 address: '0x2F6F07CDcf3588944Bf4C42aC74ff24bF56e7590',
             },
-            [EndpointId.SCROLL_V2_MAINNET]: {
-                address: '0x8731d54e9d02c286767d56ac03e8037c07e01e98',
-            },
             [EndpointId.ZKCONSENSYS_V2_MAINNET]: {
                 address: '0x808d7c71ad2ba3FA531b068a2417C63106BC0949',
             },
@@ -1295,16 +1244,6 @@ export const REWARDS: RewardsConfig = {
             // Mainnet
             [EndpointId.SONIC_V2_MAINNET]: {
                 address: '0x0000000000000000000000000000000000000000',
-            },
-        },
-    },
-    [RewardTokenName.MANTA]: {
-        name: 'MANTA',
-        networks: {
-            //
-            // Mainnet
-            [EndpointId.MANTA_V2_MAINNET]: {
-                address: '0x95CeF13441Be50d20cA4558CC0a27B601aC544E5',
             },
         },
     },
@@ -2478,46 +2417,6 @@ export const NETWORKS: NetworksConfig = {
             safeUrl: `${process.env.BASE_SAFE_URL_MAINNET}/klaytn`,
         },
     },
-    [EndpointId.MANTA_V2_MAINNET]: {
-        creditMessaging: {
-            ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.MANTA_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.MANTA_V2_MAINNET],
-                DVNS.CANARY_SPONSORED[EndpointId.MANTA_V2_MAINNET],
-            ],
-            executor: EXECUTORS.LZ_LABS[EndpointId.MANTA_V2_MAINNET],
-        },
-        tokenMessaging: {
-            ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.MANTA_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.MANTA_V2_MAINNET],
-                DVNS.CANARY_SPONSORED[EndpointId.MANTA_V2_MAINNET],
-            ],
-            executor: EXECUTORS.LZ_LABS[EndpointId.MANTA_V2_MAINNET],
-        },
-        oneSigConfig: {
-            oneSigAddress: '0xb697c9d99ca0e127bd3aa3fb46b750dc305a3342',
-            oneSigUrl: `${process.env.BASE_ONE_SIG_URL_MAINNET}/manta`,
-        },
-        safeConfig: {
-            safeAddress: '0x3f0DFccF4f7BBc0ed52A212e4d981435a7f27Cc6',
-            safeUrl: `${process.env.BASE_SAFE_URL_MAINNET}/manta`,
-            contractNetworks: {
-                [169]: {
-                    multiSendAddress: '0xA238CBeb142c10Ef7Ad8442C6D1f9E89e07e7761',
-                    multiSendCallOnlyAddress: '0x40A2aCCbd92BCA938b02010E17A5b8929b49130D',
-                    safeMasterCopyAddress: '0x3E5c63644E683549055b9Be8653de26E0B4CD36E',
-                    safeProxyFactoryAddress: '0xa6B71E26C5e0845f74c812102Ca7114b6a896AB2',
-                    fallbackHandlerAddress: '0xf48f2B2d2a534e402487b3ee7C18c33Aec0Fe5e4',
-                    createCallAddress: '0x7cbB62EaA69F79e6873cD1ecB2392971036cFAa4',
-                    signMessageLibAddress: '0xA65387F16B013cf2Af4605Ad8aA5ec25a2cbA3a2',
-                    simulateTxAccessorAddress: '0x59AD6735bCd8152B84860Cb256dD9e96b85F69Da',
-                },
-            },
-        },
-    },
     [EndpointId.MANTLE_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
@@ -2604,46 +2503,6 @@ export const NETWORKS: NetworksConfig = {
             safeUrl: `${process.env.BASE_SAFE_URL_MAINNET}/mode`,
         },
     },
-    [EndpointId.NIBIRU_V2_MAINNET]: {
-        creditMessaging: {
-            ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.NIBIRU_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.NIBIRU_V2_MAINNET],
-                DVNS.CANARY_SPONSORED[EndpointId.NIBIRU_V2_MAINNET],
-            ],
-            executor: EXECUTORS.LZ_LABS[EndpointId.NIBIRU_V2_MAINNET],
-        },
-        tokenMessaging: {
-            ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.NIBIRU_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.NIBIRU_V2_MAINNET],
-                DVNS.CANARY_SPONSORED[EndpointId.NIBIRU_V2_MAINNET],
-            ],
-            executor: EXECUTORS.LZ_LABS[EndpointId.NIBIRU_V2_MAINNET],
-        },
-        oneSigConfig: {
-            oneSigAddress: '0xd0d341b2c985875084f55d95d337b9d771985c60',
-            oneSigUrl: `${process.env.BASE_ONE_SIG_URL_MAINNET}/nibiru`,
-        },
-        safeConfig: {
-            safeAddress: '0xF9d173F325035b4A9654EA21a798b9C8b7a0B4fE',
-            safeUrl: `${process.env.BASE_SAFE_URL_MAINNET}/nibiru`,
-            contractNetworks: {
-                [6900]: {
-                    multiSendAddress: '0x998739BFdAAdde7C933B942a68053933098f9EDa',
-                    multiSendCallOnlyAddress: '0xA1dabEF33b3B82c7814B6D82A79e50F4AC44102B',
-                    safeMasterCopyAddress: '0xfb1bffC9d739B8D520DaF37dF666da4C687191EA',
-                    safeProxyFactoryAddress: '0xC22834581EbC8527d974F8a1c97E1bEA4EF910BC',
-                    fallbackHandlerAddress: '0x017062a1dE2FE6b99BE3d9d37841FeD19F573804',
-                    createCallAddress: '0xB19D6FFc2182150F8Eb585b79D4ABcd7C5640A9d',
-                    signMessageLibAddress: '0x98FFBBF51bb33A056B08ddf711f289936AafF717',
-                    simulateTxAccessorAddress: '0x727a77a074D1E6c4530e814F89E618a3298FC044',
-                },
-            },
-        },
-    },
     [EndpointId.OG_V2_MAINNET]: {
         creditMessaging: {
             ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
@@ -2676,30 +2535,6 @@ export const NETWORKS: NetworksConfig = {
         safeConfig: {
             safeAddress: '0xD6578c1C35ee901d01D99e17593E25B13994090b',
             safeUrl: `${process.env.BASE_SAFE_URL_MAINNET}/opbnb`,
-        },
-    },
-    [EndpointId.OPN_V2_MAINNET]: {
-        creditMessaging: {
-            ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.OPN_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.OPN_V2_MAINNET],
-                DVNS.CANARY_SPONSORED[EndpointId.OPN_V2_MAINNET],
-            ],
-            executor: EXECUTORS.LZ_LABS[EndpointId.OPN_V2_MAINNET],
-        },
-        tokenMessaging: {
-            ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.OPN_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.OPN_V2_MAINNET],
-                DVNS.CANARY_SPONSORED[EndpointId.OPN_V2_MAINNET],
-            ],
-            executor: EXECUTORS.LZ_LABS[EndpointId.OPN_V2_MAINNET],
-        },
-        oneSigConfig: {
-            oneSigAddress: '0x401407d3cf90d9d550fa2ff0953b097021bf08da',
-            oneSigUrl: `${process.env.BASE_ONE_SIG_URL_MAINNET}/opn`,
         },
     },
     [EndpointId.OPTIMISM_V2_MAINNET]: {
@@ -3048,34 +2883,6 @@ export const NETWORKS: NetworksConfig = {
                     simulateTxAccessorAddress: '0xa60175Fe4Ea218afE3C5dD23203a0fe82BDB6638',
                 },
             },
-        },
-    },
-    [EndpointId.SCROLL_V2_MAINNET]: {
-        creditMessaging: {
-            ...DEFAULT_CREDIT_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.SCROLL_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.SCROLL_V2_MAINNET],
-                DVNS.CANARY_SPONSORED[EndpointId.SCROLL_V2_MAINNET],
-            ],
-            executor: EXECUTORS.LZ_LABS[EndpointId.SCROLL_V2_MAINNET],
-        },
-        tokenMessaging: {
-            ...DEFAULT_TOKEN_MESSAGING_NETWORK_CONFIG,
-            requiredDVNs: [
-                DVNS.NETHERMIND[EndpointId.SCROLL_V2_MAINNET],
-                DVNS.LZ_LABS[EndpointId.SCROLL_V2_MAINNET],
-                DVNS.CANARY_SPONSORED[EndpointId.SCROLL_V2_MAINNET],
-            ],
-            executor: EXECUTORS.LZ_LABS[EndpointId.SCROLL_V2_MAINNET],
-        },
-        oneSigConfig: {
-            oneSigAddress: '0xe46b47be62785c20c6f3cb89f7043ea045e6f88e',
-            oneSigUrl: `${process.env.BASE_ONE_SIG_URL_MAINNET}/scroll`,
-        },
-        safeConfig: {
-            safeAddress: '0xC02c4Ac2DBaA4eC11C306dDb0ABab5b421bd19fB',
-            safeUrl: `${process.env.BASE_SAFE_URL_MAINNET}/scroll`,
         },
     },
     [EndpointId.SEI_V2_MAINNET]: {

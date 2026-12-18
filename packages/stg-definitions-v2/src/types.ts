@@ -61,7 +61,6 @@ export enum RewardTokenName {
     WETH = 'WETH',
     ETH = 'ETH',
     S = 'S',
-    MANTA = 'MANTA',
     EURC = 'EURC',
 }
 

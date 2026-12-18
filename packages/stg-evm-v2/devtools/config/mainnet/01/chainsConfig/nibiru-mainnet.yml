@@ -17,9 +17,22 @@ treasurer:
     usdc: true
 unwire:
   token_messaging:
-    direction: to
+    direction: both
     allowed_peers:
       - nibiru-mainnet
+      - iota-mainnet
+      - telcoin-mainnet
+    deprecated_peers:
+      - abstract-mainnet
+      - manta-mainnet
+      - opn-mainnet
+      - scroll-mainnet
+  credit_messaging:
+    direction: both
+    allowed_peers:
+      - nibiru-mainnet
+      - iota-mainnet
+      - telcoin-mainnet
     deprecated_peers:
       - abstract-mainnet
       - manta-mainnet
