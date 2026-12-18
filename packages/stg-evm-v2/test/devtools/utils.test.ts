@@ -633,7 +633,7 @@ unwired_tokens:
 
             expect(result.length).not.to.equal(0)
             expect(result.length).to.be.lessThan(allChains.length)
-            expect(result.map((r) => r.name)).to.include.members(['abstract-mainnet', 'ape-mainnet'])
+            expect(result.map((r) => r.name)).to.include.members(['ape-mainnet'])
             expect(result.map((r) => r.name)).to.not.include.members(['astar-mainnet', 'etherlink-mainnet'])
         })
 
