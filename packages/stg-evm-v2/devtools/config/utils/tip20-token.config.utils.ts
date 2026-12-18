@@ -44,7 +44,7 @@ export default async function buildTIP20TokenGraph(
     // First let's create the HardhatRuntimeEnvironment objects for all networks
     const getEnvironment = createGetHreByEid()
     const getAssetAddresses = createGetAssetAddresses(getEnvironment)
-    const getStargateMultisigTestnet = createGetNamedAccount(getEnvironment)
+    const getNamedAccount = createGetNamedAccount(getEnvironment)
 
     const contracts = await Promise.all(
         validChains.map(async (chain) => {
@@ -52,12 +52,12 @@ export default async function buildTIP20TokenGraph(
             const stargateOnesig = getOneSigAddressMaybe(chain.eid)
             const assetAddresses = await getAssetAddresses(chain.eid, [tokenName])
 
-            // the role will be the stargate onesig if defined, otherwise it will be the token admin if it is a testnet chain
+            // Prefer Stargate OneSig and fall back to the deployer on testnet.
             const onesigRole =
                 stargateOnesig !== undefined
                     ? stargateOnesig
                     : stage === Stage.TESTNET
-                      ? await getStargateMultisigTestnet(chain.eid, 'tokenAdmin')
+                      ? await getNamedAccount(chain.eid, 'deployer')
                       : undefined
 
             return {
