@@ -32,6 +32,11 @@ jobs:
     secrets: inherit
 
   sandbox:
+    # Disabled: every run since at least 2026-09-23 has failed, so the check gives no signal.
+    # - sandbox: "Login to Amazon ECR" fails with NoCredentials (AWS secrets missing).
+    # - testnet/mainnet simulation: anvil fork containers segfault on start (exit 139), before any config runs.
+    # Re-enable once AWS creds are restored and the devtools/foundry anvil image works on current runners.
+    if: false
     name: Check deployment & configuration
     needs: build
     uses: ./.github/workflows/reusable-configure.yaml
