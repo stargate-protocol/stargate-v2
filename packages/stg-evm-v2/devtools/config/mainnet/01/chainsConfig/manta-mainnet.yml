@@ -19,8 +19,24 @@ treasurer:
     eth: true
 unwire:
   token_messaging:
-    direction: from
+    direction: both
     allowed_peers:
       - manta-mainnet
+      - iota-mainnet
+      - telcoin-mainnet
     deprecated_peers:
       - scroll-mainnet
+      - abstract-mainnet
+      - nibiru-mainnet
+      - opn-mainnet
+  credit_messaging:
+    direction: both
+    allowed_peers:
+      - manta-mainnet
+      - iota-mainnet
+      - telcoin-mainnet
+    deprecated_peers:
+      - scroll-mainnet
+      - abstract-mainnet
+      - nibiru-mainnet
+      - opn-mainnet
